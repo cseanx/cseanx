@@ -1,70 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1478" width="900" height="1478" role="img" aria-labelledby="windowTitle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1432" width="900" height="1432" role="img" aria-labelledby="windowTitle">
 <title id="windowTitle">Command Prompt window: SEAN, third-year Computer Science, Philippines, RA!N SYSTEMS, Stellar Instawards grantee; projects, stack, and activity signal trace</title>
 <defs>
-  <clipPath id="winClip"><rect width="900" height="1478" rx="8"/></clipPath>
+  <clipPath id="winClip"><rect width="900" height="1432" rx="8"/></clipPath>
   <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <line x1="0" y1="0" x2="0" y2="6" stroke="#8a8a8a" stroke-opacity="0.16" stroke-width="2"/>
   </pattern>
   <style>
 text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-size: 16.5px; }
 .ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
-.anim { }
-.stay { animation: stay 10.5s step-end infinite; }
-.typeCaret { animation: caretMove 10.5s step-end infinite; }
-.blink { animation: finalCaret 10.5s step-end infinite; }
-.a1 { animation: a1 10.5s step-end infinite; }
-.a2 { animation: a2 10.5s step-end infinite; }
-.a3 { animation: a3 10.5s step-end infinite; }
-.a4 { animation: a4 10.5s step-end infinite; }
-.a5 { animation: a5 10.5s step-end infinite; }
-.a6 { animation: a6 10.5s step-end infinite; }
-.a7 { animation: a7 10.5s step-end infinite; }
-.a8 { animation: a8 10.5s step-end infinite; }
-.a9 { animation: a9 10.5s step-end infinite; }
-.a10 { animation: a10 10.5s step-end infinite; }
-.a11 { animation: a11 10.5s step-end infinite; }
-.a12 { animation: a12 10.5s step-end infinite; }
-.a13 { animation: a13 10.5s step-end infinite; }
-.a14 { animation: a14 10.5s step-end infinite; }
-.a15 { animation: a15 10.5s step-end infinite; }
-.a16 { animation: a16 10.5s step-end infinite; }
-.a17 { animation: a17 10.5s step-end infinite; }
-.a18 { animation: a18 10.5s step-end infinite; }
-.a19 { animation: a19 10.5s step-end infinite; }
-.a20 { animation: a20 10.5s step-end infinite; }
-.a21 { animation: a21 10.5s step-end infinite; }
-.a22 { animation: a22 10.5s step-end infinite; }
-.a23 { animation: a23 10.5s step-end infinite; }
-@keyframes stay { 0% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes caretMove { 0% { transform: translateX(0px); opacity: 1; } 4.7619% { transform: translateX(9.08px); opacity: 1; } 5.5238% { transform: translateX(18.16px); opacity: 1; } 6.2857% { transform: translateX(27.24px); opacity: 1; } 7.0476% { transform: translateX(36.32px); opacity: 1; } 7.8095% { transform: translateX(45.40px); opacity: 1; } 8.5714% { transform: translateX(54.48px); opacity: 1; } 9.3333% { transform: translateX(63.56px); opacity: 1; } 10.0952% { transform: translateX(72.64px); opacity: 1; } 10.8571% { transform: translateX(81.72px); opacity: 1; } 11.6190% { transform: translateX(90.80px); opacity: 1; } 12.3810% { transform: translateX(99.88px); opacity: 1; } 13.1429% { transform: translateX(108.96px); opacity: 1; } 13.9048% { transform: translateX(118.04px); opacity: 1; } 14.6667% { transform: translateX(127.12px); opacity: 1; } 15.4286% { transform: translateX(136.20px); opacity: 1; } 16.1905% { transform: translateX(145.28px); opacity: 1; } 17.5238% { transform: translateX(145.28px); opacity: 0; } 100% { transform: translateX(145.28px); opacity: 0; } }
-@keyframes finalCaret { 0% { opacity: 0; } 25.9048% { opacity: 1; } 30.6667% { opacity: 0; } 35.4286% { opacity: 1; } 40.1905% { opacity: 0; } 44.9524% { opacity: 1; } 49.7143% { opacity: 0; } 54.4762% { opacity: 1; } 59.2381% { opacity: 0; } 64.0000% { opacity: 1; } 68.7619% { opacity: 0; } 73.5238% { opacity: 1; } 78.2857% { opacity: 0; } 83.0476% { opacity: 1; } 87.8095% { opacity: 0; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a1 { 0% { opacity: 0; } 18.5714% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a2 { 0% { opacity: 0; } 19.3333% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a3 { 0% { opacity: 0; } 20.0952% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a4 { 0% { opacity: 0; } 20.8571% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a5 { 0% { opacity: 0; } 21.6190% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a6 { 0% { opacity: 0; } 4.7619% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a7 { 0% { opacity: 0; } 5.5238% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a8 { 0% { opacity: 0; } 6.2857% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a9 { 0% { opacity: 0; } 7.0476% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a10 { 0% { opacity: 0; } 8.5714% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a11 { 0% { opacity: 0; } 9.3333% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a12 { 0% { opacity: 0; } 10.0952% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a13 { 0% { opacity: 0; } 10.8571% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a14 { 0% { opacity: 0; } 11.6190% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a15 { 0% { opacity: 0; } 12.3810% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a16 { 0% { opacity: 0; } 13.1429% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a17 { 0% { opacity: 0; } 13.9048% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a18 { 0% { opacity: 0; } 14.6667% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a19 { 0% { opacity: 0; } 15.4286% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a20 { 0% { opacity: 0; } 16.1905% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a21 { 0% { opacity: 0; } 23.1429% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a22 { 0% { opacity: 0; } 24.3810% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes a23 { 0% { opacity: 0; } 25.9048% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+.appear { animation: appear 0.01s step-end both; }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+.fadeChart { animation: fadeIn 0.42s ease-out both; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.typingCaret { opacity: 0; }
+.caretMove1 { animation: caretMove1 0.560s step-end 0.300s forwards; }
+.caretShow1 { animation: caretShow1 0.560s step-end 0.300s forwards; }
+.caretMove2 { animation: caretMove2 0.455s step-end 1.670s forwards; }
+.caretShow2 { animation: caretShow2 0.455s step-end 1.670s forwards; }
+.caretMove3 { animation: caretMove3 0.630s step-end 2.630s forwards; }
+.caretShow3 { animation: caretShow3 0.630s step-end 2.630s forwards; }
+.caretMove4 { animation: caretMove4 0.350s step-end 4.200s forwards; }
+.caretShow4 { animation: caretShow4 0.350s step-end 4.200s forwards; }
+.caretMove5 { animation: caretMove5 0.595s step-end 5.325s forwards; }
+.caretShow5 { animation: caretShow5 0.595s step-end 5.325s forwards; }
+@keyframes caretMove1 { 0.0000% { transform: translateX(9.08px); } 6.2500% { transform: translateX(18.16px); } 12.5000% { transform: translateX(27.24px); } 18.7500% { transform: translateX(36.32px); } 25.0000% { transform: translateX(45.40px); } 31.2500% { transform: translateX(54.48px); } 37.5000% { transform: translateX(63.56px); } 43.7500% { transform: translateX(72.64px); } 50.0000% { transform: translateX(81.72px); } 56.2500% { transform: translateX(90.80px); } 62.5000% { transform: translateX(99.88px); } 68.7500% { transform: translateX(108.96px); } 75.0000% { transform: translateX(118.04px); } 81.2500% { transform: translateX(127.12px); } 87.5000% { transform: translateX(136.20px); } 93.7500% { transform: translateX(145.28px); } 100% { transform: translateX(145.28px); } }
+@keyframes caretShow1 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretMove2 { 0.0000% { transform: translateX(9.08px); } 7.6923% { transform: translateX(18.16px); } 15.3846% { transform: translateX(27.24px); } 23.0769% { transform: translateX(36.32px); } 30.7692% { transform: translateX(45.40px); } 38.4615% { transform: translateX(54.48px); } 46.1538% { transform: translateX(63.56px); } 53.8462% { transform: translateX(72.64px); } 61.5385% { transform: translateX(81.72px); } 69.2308% { transform: translateX(90.80px); } 76.9231% { transform: translateX(99.88px); } 84.6154% { transform: translateX(108.96px); } 92.3077% { transform: translateX(118.04px); } 100% { transform: translateX(118.04px); } }
+@keyframes caretShow2 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretMove3 { 0.0000% { transform: translateX(9.08px); } 5.5556% { transform: translateX(18.16px); } 11.1111% { transform: translateX(27.24px); } 16.6667% { transform: translateX(36.32px); } 22.2222% { transform: translateX(45.40px); } 27.7778% { transform: translateX(54.48px); } 33.3333% { transform: translateX(63.56px); } 38.8889% { transform: translateX(72.64px); } 44.4444% { transform: translateX(81.72px); } 50.0000% { transform: translateX(90.80px); } 55.5556% { transform: translateX(99.88px); } 61.1111% { transform: translateX(108.96px); } 66.6667% { transform: translateX(118.04px); } 72.2222% { transform: translateX(127.12px); } 77.7778% { transform: translateX(136.20px); } 83.3333% { transform: translateX(145.28px); } 88.8889% { transform: translateX(154.36px); } 94.4444% { transform: translateX(163.44px); } 100% { transform: translateX(163.44px); } }
+@keyframes caretShow3 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretMove4 { 0.0000% { transform: translateX(9.08px); } 10.0000% { transform: translateX(18.16px); } 20.0000% { transform: translateX(27.24px); } 30.0000% { transform: translateX(36.32px); } 40.0000% { transform: translateX(45.40px); } 50.0000% { transform: translateX(54.48px); } 60.0000% { transform: translateX(63.56px); } 70.0000% { transform: translateX(72.64px); } 80.0000% { transform: translateX(81.72px); } 90.0000% { transform: translateX(90.80px); } 100% { transform: translateX(90.80px); } }
+@keyframes caretShow4 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretMove5 { 0.0000% { transform: translateX(9.08px); } 5.8824% { transform: translateX(18.16px); } 11.7647% { transform: translateX(27.24px); } 17.6471% { transform: translateX(36.32px); } 23.5294% { transform: translateX(45.40px); } 29.4118% { transform: translateX(54.48px); } 35.2941% { transform: translateX(63.56px); } 41.1765% { transform: translateX(72.64px); } 47.0588% { transform: translateX(81.72px); } 52.9412% { transform: translateX(90.80px); } 58.8235% { transform: translateX(99.88px); } 64.7059% { transform: translateX(108.96px); } 70.5882% { transform: translateX(118.04px); } 76.4706% { transform: translateX(127.12px); } 82.3529% { transform: translateX(136.20px); } 88.2353% { transform: translateX(145.28px); } 94.1176% { transform: translateX(154.36px); } 100% { transform: translateX(154.36px); } }
+@keyframes caretShow5 { from { opacity: 1; } to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; }
-  .typeCaret { opacity: 0 !important; }
-  .anim { opacity: 1 !important; }
+  .typingCaret { opacity: 0 !important; }
 }
 </style>
 </defs>
@@ -83,50 +54,120 @@ text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-si
   <g transform="translate(784.5,13.5) scale(0.9167)"><path d="M1 6h10" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
   <g transform="translate(828.5,13.5) scale(0.9167)"><rect x="1.5" y="1.5" width="9" height="9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
   <g transform="translate(872.5,13.5) scale(0.9167)"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
-  <rect x="0" y="38" width="900" height="1440" fill="#0c0c0c"/>
-
-  <!-- animated intro -->
-  <text class="stay anim" x="17" y="65" fill="#cccccc">Microsoft Windows [Version 10.0.26200.10251]</text>
-  <text class="stay anim" x="17" y="88" fill="#cccccc">(c) Microsoft Corporation. All rights reserved.</text>
-  <text class="stay anim" x="17" y="134" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs">C:\Users\sean&gt;</text>
-  <text class="a6" x="153.20" y="134" fill="#cccccc">t</text><text class="a7" x="162.28" y="134" fill="#cccccc">y</text><text class="a8" x="171.36" y="134" fill="#cccccc">p</text><text class="a9" x="180.44" y="134" fill="#cccccc">e</text><text class="a10" x="198.60" y="134" fill="#cccccc">p</text><text class="a11" x="207.68" y="134" fill="#cccccc">r</text><text class="a12" x="216.76" y="134" fill="#cccccc">o</text><text class="a13" x="225.84" y="134" fill="#cccccc">f</text><text class="a14" x="234.92" y="134" fill="#cccccc">i</text><text class="a15" x="244.00" y="134" fill="#cccccc">l</text><text class="a16" x="253.08" y="134" fill="#cccccc">e</text><text class="a17" x="262.16" y="134" fill="#cccccc">.</text><text class="a18" x="271.24" y="134" fill="#cccccc">t</text><text class="a19" x="280.32" y="134" fill="#cccccc">x</text><text class="a20" x="289.40" y="134" fill="#cccccc">t</text>
-  <rect class="typeCaret" x="153.20" y="120" width="8.8" height="17" fill="#cccccc"/>
-  <g class="a1"><rect x="17" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="170" y="145" width="45" height="21" fill="#f2f2f2"/><rect x="233" y="145" width="27" height="21" fill="#f2f2f2"/><rect x="287" y="145" width="18" height="21" fill="#f2f2f2"/></g>
-  <g class="a2"><rect x="17" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="166" width="36" height="21" fill="#f2f2f2"/><rect x="287" y="166" width="18" height="21" fill="#f2f2f2"/></g>
-  <g class="a3"><rect x="17" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="187" width="45" height="21" fill="#f2f2f2"/><rect x="161" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="233" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="260" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="287" y="187" width="18" height="21" fill="#f2f2f2"/></g>
-  <g class="a4"><rect x="62" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="269" y="208" width="36" height="21" fill="#f2f2f2"/></g>
-  <g class="a5"><rect x="17" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="161" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="278" y="229" width="27" height="21" fill="#f2f2f2"/></g>
-  <text class="a21 anim" x="17" y="272" fill="#cccccc">Third-year Computer Science / Philippines</text>
-  <text class="a22 anim" x="17" y="295" fill="#cccccc">RA!N SYSTEMS (branch of RA!N STUDIO) / Stellar Instawards grantee</text>
-  <text class="a23 anim" x="17" y="341" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs">C:\Users\sean&gt;</text>
-  <rect class="blink anim" x="153.20" y="327" width="8.8" height="17" fill="#cccccc"/>
-
-  <!-- static transcript -->
-  <text x="17" y="387" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; tree projects</text>
-  <text x="17" y="433" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects</text>
-  <text x="17" y="456" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">INIT.AI</tspan></text>
-  <text x="17" y="479" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">urban heat intelligence</tspan></text>
-  <text x="17" y="502" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">tulay</tspan></text>
-  <text x="17" y="525" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">cross-border QR settlement</tspan></text>
-  <text x="17" y="571" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type pipelines.txt</text>
-  <text x="60" y="617" fill="#cccccc" font-size="13" letter-spacing="1.2">INIT.AI</text>
-  <g><rect x="60" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">SATELLITE DATA</text><text x="72" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">MODIS / SENTINEL-2</text><line x1="282" y1="648" x2="316" y2="648" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 644 L323 648 L316 652 Z" fill="#8a8a8a"/><rect x="328" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">HEAT INTELLIGENCE</text><text x="340" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">HOTSPOTS / EXPOSURE</text><line x1="550" y1="648" x2="584" y2="648" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 644 L591 648 L584 652 Z" fill="#8a8a8a"/><rect x="596" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">STELLAR ATTEST</text><text x="608" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">SOROBAN / TESTNET</text></g>
-  <text x="60" y="700" fill="#cccccc" font-size="13" letter-spacing="1.2">TULAY</text>
-  <g><rect x="60" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">USDC LOCK</text><text x="72" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">PASSKEY ACCOUNT</text><line x1="282" y1="731" x2="316" y2="731" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 727 L323 731 L316 735 Z" fill="#8a8a8a"/><rect x="328" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">MILESTONE ESCROW</text><text x="340" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">TRUSTLESS WORK</text><line x1="550" y1="731" x2="584" y2="731" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 727 L591 731 L584 735 Z" fill="#8a8a8a"/><rect x="596" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">QR PAYOUT</text><text x="608" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">QR PH / GAIAN</text></g>
-  <text x="17" y="806" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; tree stack</text>
-  <text x="17" y="852" fill="#cccccc" xml:space="preserve">stack</text>
-  <text x="17" y="875" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">languages</tspan></text>
-  <text x="17" y="898" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">TypeScript / Python / Rust</tspan></text>
-  <text x="17" y="921" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">web</tspan></text>
-  <text x="17" y="944" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">React / Next.js / Vite / Tailwind CSS / FastAPI</tspan></text>
-  <text x="17" y="967" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">data</tspan></text>
-  <text x="17" y="990" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">PostgreSQL/PostGIS / Neon / SQLite / SQLAlchemy / Drizzle ORM</tspan></text>
-  <text x="17" y="1013" xml:space="preserve"><tspan fill="#6f6f6f">│       </tspan><tspan fill="#cccccc">NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop</tspan></text>
-  <text x="17" y="1036" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">stellar</tspan></text>
-  <text x="17" y="1059" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">Soroban / USDC / Smart Account Kit / Trustless Work</tspan></text>
-  <text x="17" y="1082" xml:space="preserve"><tspan fill="#6f6f6f">        </tspan><tspan fill="#cccccc">Reflector / Fystack / Gaian</tspan></text>
-  <text x="17" y="1128" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type activity.log</text>
-  <g transform="translate(17, 1139)"><rect x="0.5" y="0.5" width="865" height="291" rx="8" fill="#0c0c0c" stroke="#2b2b2b"/>
+  <rect x="0" y="38" width="900" height="1394" fill="#0c0c0c"/>
+  <text x="17" y="65" fill="#cccccc">Microsoft Windows [Version 10.0.26200.10251]</text>
+  <text x="17" y="88" fill="#cccccc">(c) Microsoft Corporation. All rights reserved.</text>
+  <text x="17" y="134" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <text class="appear" style="animation-delay:0.300s" x="153.20" y="134" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:0.335s" x="162.28" y="134" fill="#cccccc">y</text>
+  <text class="appear" style="animation-delay:0.370s" x="171.36" y="134" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:0.405s" x="180.44" y="134" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:0.475s" x="198.60" y="134" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:0.510s" x="207.68" y="134" fill="#cccccc">r</text>
+  <text class="appear" style="animation-delay:0.545s" x="216.76" y="134" fill="#cccccc">o</text>
+  <text class="appear" style="animation-delay:0.580s" x="225.84" y="134" fill="#cccccc">f</text>
+  <text class="appear" style="animation-delay:0.615s" x="234.92" y="134" fill="#cccccc">i</text>
+  <text class="appear" style="animation-delay:0.650s" x="244.00" y="134" fill="#cccccc">l</text>
+  <text class="appear" style="animation-delay:0.685s" x="253.08" y="134" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:0.720s" x="262.16" y="134" fill="#cccccc">.</text>
+  <text class="appear" style="animation-delay:0.755s" x="271.24" y="134" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:0.790s" x="280.32" y="134" fill="#cccccc">x</text>
+  <text class="appear" style="animation-delay:0.825s" x="289.40" y="134" fill="#cccccc">t</text>
+  <g class="typingCaret caretShow1"><rect class="caretMove1" x="153.20" y="120" width="8.8" height="17" fill="#cccccc"/></g>
+  <g class="appear" style="animation-delay:0.940s"><rect x="17" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="170" y="145" width="45" height="21" fill="#f2f2f2"/><rect x="233" y="145" width="27" height="21" fill="#f2f2f2"/><rect x="287" y="145" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="appear" style="animation-delay:1.010s"><rect x="17" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="166" width="36" height="21" fill="#f2f2f2"/><rect x="287" y="166" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="appear" style="animation-delay:1.080s"><rect x="17" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="187" width="45" height="21" fill="#f2f2f2"/><rect x="161" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="233" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="260" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="287" y="187" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="appear" style="animation-delay:1.150s"><rect x="62" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="269" y="208" width="36" height="21" fill="#f2f2f2"/></g>
+  <g class="appear" style="animation-delay:1.220s"><rect x="17" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="161" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="278" y="229" width="27" height="21" fill="#f2f2f2"/></g>
+  <text class="appear" style="animation-delay:1.320s" x="17" y="272" fill="#cccccc">Third-year Computer Science / Philippines</text>
+  <text class="appear" style="animation-delay:1.410s" x="17" y="295" fill="#cccccc">RA!N SYSTEMS (branch of RA!N STUDIO) / Stellar Instawards grantee</text>
+  <text class="appear" style="animation-delay:1.570s" x="17" y="341" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <text class="appear" style="animation-delay:1.670s" x="153.20" y="341" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:1.705s" x="162.28" y="341" fill="#cccccc">r</text>
+  <text class="appear" style="animation-delay:1.740s" x="171.36" y="341" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:1.775s" x="180.44" y="341" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:1.845s" x="198.60" y="341" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:1.880s" x="207.68" y="341" fill="#cccccc">r</text>
+  <text class="appear" style="animation-delay:1.915s" x="216.76" y="341" fill="#cccccc">o</text>
+  <text class="appear" style="animation-delay:1.950s" x="225.84" y="341" fill="#cccccc">j</text>
+  <text class="appear" style="animation-delay:1.985s" x="234.92" y="341" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:2.020s" x="244.00" y="341" fill="#cccccc">c</text>
+  <text class="appear" style="animation-delay:2.055s" x="253.08" y="341" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:2.090s" x="262.16" y="341" fill="#cccccc">s</text>
+  <g class="typingCaret caretShow2"><rect class="caretMove2" x="153.20" y="327" width="8.8" height="17" fill="#cccccc"/></g>
+  <text class="appear" style="animation-delay:2.205s" x="17" y="387" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects</text>
+  <text class="appear" style="animation-delay:2.250s" x="17" y="410" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">INIT.AI</tspan></text>
+  <text class="appear" style="animation-delay:2.295s" x="17" y="433" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">urban heat intelligence</tspan></text>
+  <text class="appear" style="animation-delay:2.340s" x="17" y="456" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">tulay</tspan></text>
+  <text class="appear" style="animation-delay:2.385s" x="17" y="479" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">cross-border QR settlement</tspan></text>
+  <text class="appear" style="animation-delay:2.530s" x="17" y="525" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <text class="appear" style="animation-delay:2.630s" x="153.20" y="525" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:2.665s" x="162.28" y="525" fill="#cccccc">y</text>
+  <text class="appear" style="animation-delay:2.700s" x="171.36" y="525" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:2.735s" x="180.44" y="525" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:2.805s" x="198.60" y="525" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:2.840s" x="207.68" y="525" fill="#cccccc">i</text>
+  <text class="appear" style="animation-delay:2.875s" x="216.76" y="525" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:2.910s" x="225.84" y="525" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:2.945s" x="234.92" y="525" fill="#cccccc">l</text>
+  <text class="appear" style="animation-delay:2.980s" x="244.00" y="525" fill="#cccccc">i</text>
+  <text class="appear" style="animation-delay:3.015s" x="253.08" y="525" fill="#cccccc">n</text>
+  <text class="appear" style="animation-delay:3.050s" x="262.16" y="525" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:3.085s" x="271.24" y="525" fill="#cccccc">s</text>
+  <text class="appear" style="animation-delay:3.120s" x="280.32" y="525" fill="#cccccc">.</text>
+  <text class="appear" style="animation-delay:3.155s" x="289.40" y="525" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:3.190s" x="298.48" y="525" fill="#cccccc">x</text>
+  <text class="appear" style="animation-delay:3.225s" x="307.56" y="525" fill="#cccccc">t</text>
+  <g class="typingCaret caretShow3"><rect class="caretMove3" x="153.20" y="511" width="8.8" height="17" fill="#cccccc"/></g>
+  <text class="appear" style="animation-delay:3.340s" x="60" y="571" fill="#cccccc" font-size="13" letter-spacing="1.2">INIT.AI</text>
+  <g class="appear" style="animation-delay:3.400s"><rect x="60" y="580" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="598" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">SATELLITE DATA</text><text x="72" y="614" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">MODIS / SENTINEL-2</text></g>
+  <g class="appear" style="animation-delay:3.490s"><line x1="282" y1="602" x2="316" y2="602" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 598 L323 602 L316 606 Z" fill="#8a8a8a"/><rect x="328" y="580" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="598" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">HEAT INTELLIGENCE</text><text x="340" y="614" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">HOTSPOTS / EXPOSURE</text></g>
+  <g class="appear" style="animation-delay:3.580s"><line x1="550" y1="602" x2="584" y2="602" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 598 L591 602 L584 606 Z" fill="#8a8a8a"/><rect x="596" y="580" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="598" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">STELLAR ATTEST</text><text x="608" y="614" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">SOROBAN / TESTNET</text></g>
+  <text class="appear" style="animation-delay:3.660s" x="60" y="654" fill="#cccccc" font-size="13" letter-spacing="1.2">TULAY</text>
+  <g class="appear" style="animation-delay:3.720s"><rect x="60" y="663" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="681" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">USDC LOCK</text><text x="72" y="697" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">PASSKEY ACCOUNT</text></g>
+  <g class="appear" style="animation-delay:3.810s"><line x1="282" y1="685" x2="316" y2="685" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 681 L323 685 L316 689 Z" fill="#8a8a8a"/><rect x="328" y="663" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="681" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">MILESTONE ESCROW</text><text x="340" y="697" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">TRUSTLESS WORK</text></g>
+  <g class="appear" style="animation-delay:3.900s"><line x1="550" y1="685" x2="584" y2="685" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 681 L591 685 L584 689 Z" fill="#8a8a8a"/><rect x="596" y="663" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="681" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">QR PAYOUT</text><text x="608" y="697" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">QR PH / GAIAN</text></g>
+  <text class="appear" style="animation-delay:4.100s" x="17" y="760" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <text class="appear" style="animation-delay:4.200s" x="153.20" y="760" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:4.235s" x="162.28" y="760" fill="#cccccc">r</text>
+  <text class="appear" style="animation-delay:4.270s" x="171.36" y="760" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:4.305s" x="180.44" y="760" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:4.375s" x="198.60" y="760" fill="#cccccc">s</text>
+  <text class="appear" style="animation-delay:4.410s" x="207.68" y="760" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:4.445s" x="216.76" y="760" fill="#cccccc">a</text>
+  <text class="appear" style="animation-delay:4.480s" x="225.84" y="760" fill="#cccccc">c</text>
+  <text class="appear" style="animation-delay:4.515s" x="234.92" y="760" fill="#cccccc">k</text>
+  <g class="typingCaret caretShow4"><rect class="caretMove4" x="153.20" y="746" width="8.8" height="17" fill="#cccccc"/></g>
+  <text class="appear" style="animation-delay:4.630s" x="17" y="806" fill="#cccccc" xml:space="preserve">stack</text>
+  <text class="appear" style="animation-delay:4.675s" x="17" y="829" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">languages</tspan></text>
+  <text class="appear" style="animation-delay:4.720s" x="17" y="852" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">TypeScript / Python / Rust</tspan></text>
+  <text class="appear" style="animation-delay:4.765s" x="17" y="875" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">web</tspan></text>
+  <text class="appear" style="animation-delay:4.810s" x="17" y="898" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">React / Next.js / Vite / Tailwind CSS / FastAPI</tspan></text>
+  <text class="appear" style="animation-delay:4.855s" x="17" y="921" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">data</tspan></text>
+  <text class="appear" style="animation-delay:4.900s" x="17" y="944" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">PostgreSQL/PostGIS / Neon / SQLite / SQLAlchemy / Drizzle ORM</tspan></text>
+  <text class="appear" style="animation-delay:4.945s" x="17" y="967" xml:space="preserve"><tspan fill="#6f6f6f">│       </tspan><tspan fill="#cccccc">NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop</tspan></text>
+  <text class="appear" style="animation-delay:4.990s" x="17" y="990" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">stellar</tspan></text>
+  <text class="appear" style="animation-delay:5.035s" x="17" y="1013" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">Soroban / USDC / Smart Account Kit / Trustless Work</tspan></text>
+  <text class="appear" style="animation-delay:5.080s" x="17" y="1036" xml:space="preserve"><tspan fill="#6f6f6f">        </tspan><tspan fill="#cccccc">Reflector / Fystack / Gaian</tspan></text>
+  <text class="appear" style="animation-delay:5.225s" x="17" y="1082" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <text class="appear" style="animation-delay:5.325s" x="153.20" y="1082" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:5.360s" x="162.28" y="1082" fill="#cccccc">y</text>
+  <text class="appear" style="animation-delay:5.395s" x="171.36" y="1082" fill="#cccccc">p</text>
+  <text class="appear" style="animation-delay:5.430s" x="180.44" y="1082" fill="#cccccc">e</text>
+  <text class="appear" style="animation-delay:5.500s" x="198.60" y="1082" fill="#cccccc">a</text>
+  <text class="appear" style="animation-delay:5.535s" x="207.68" y="1082" fill="#cccccc">c</text>
+  <text class="appear" style="animation-delay:5.570s" x="216.76" y="1082" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:5.605s" x="225.84" y="1082" fill="#cccccc">i</text>
+  <text class="appear" style="animation-delay:5.640s" x="234.92" y="1082" fill="#cccccc">v</text>
+  <text class="appear" style="animation-delay:5.675s" x="244.00" y="1082" fill="#cccccc">i</text>
+  <text class="appear" style="animation-delay:5.710s" x="253.08" y="1082" fill="#cccccc">t</text>
+  <text class="appear" style="animation-delay:5.745s" x="262.16" y="1082" fill="#cccccc">y</text>
+  <text class="appear" style="animation-delay:5.780s" x="271.24" y="1082" fill="#cccccc">.</text>
+  <text class="appear" style="animation-delay:5.815s" x="280.32" y="1082" fill="#cccccc">l</text>
+  <text class="appear" style="animation-delay:5.850s" x="289.40" y="1082" fill="#cccccc">o</text>
+  <text class="appear" style="animation-delay:5.885s" x="298.48" y="1082" fill="#cccccc">g</text>
+  <g class="typingCaret caretShow5"><rect class="caretMove5" x="153.20" y="1068" width="8.8" height="17" fill="#cccccc"/></g>
+  <g class="fadeChart" style="animation-delay:6.050s" transform="translate(17, 1093)"><rect x="0.5" y="0.5" width="865" height="291" rx="8" fill="#0c0c0c" stroke="#2b2b2b"/>
     <text x="24" y="32" fill="#8a8a8a" font-size="12" letter-spacing="1.5">ACTIVITY.SIGNAL / LAST 12 MONTHS</text>
     <text x="842" y="32" text-anchor="end" fill="#cccccc" font-size="12">675 CONTRIBUTIONS / 65 ACTIVE DAYS</text>
     <line x1="24" y1="46" x2="842" y2="46" stroke="#1f1f1f"/>
@@ -184,7 +225,6 @@ text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-si
     <text x="260" y="278" fill="#cccccc" font-size="11.5">2026-12-13 / 148</text>
     <text x="520" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">LONGEST STREAK</text>
     <text x="520" y="278" fill="#cccccc" font-size="11.5">11 DAYS / 08-16..08-26</text></g>
-  <text x="17" y="1457" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
-  <rect x="153.20" y="1443" width="8.8" height="17" fill="#cccccc"/>
+  <g class="appear" style="animation-delay:6.630s"><text x="17" y="1411" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text><rect x="153.20" y="1397" width="8.8" height="17" fill="#cccccc"/></g>
 </g>
 </svg>

@@ -102,71 +102,44 @@ const FS = 16.5;
 const CW = 9.08;
 const PAD_L = 17;
 const LH = 23;
+const PROMPT = "C:\\Users\\sean>";
+const PROMPT_WIDTH = 14 * CW;
+const CMD_X0 = PAD_L + 15 * CW;
+const CHAR_STEP = 0.035;
 
 // ---------------------------------------------------------------------------
-// Animated hero CSS (original typing + SEAN reveal animation)
+// One-shot timeline helpers
 // ---------------------------------------------------------------------------
-const T = 10.5;
-const pct = (t) => (Math.round((t / T) * 1e6) / 1e4).toFixed(4) + "%";
-const typeStart = 0.5;
-const typeStep = 0.08;
-const command = "type profile.txt";
-const typeEnd = typeStart + command.length * typeStep;
-const enterTime = 1.84;
-const outStart = 1.95;
-const artStart = [0, 1, 2, 3, 4].map((i) => outStart + i * 0.08);
-const cap1 = 2.43;
-const cap2 = 2.56;
-const finalPromptT = 2.72;
-const hideT = 9.55;
-
-let animSeq = 0;
-const animationCss = [];
+const cssRules = [];
 const keyframes = [];
+let caretSeq = 0;
 
-function addAppear(tin, tout) {
-  const name = "a" + (++animSeq);
-  keyframes.push(
-    `@keyframes ${name} { 0% { opacity: 0; } ${pct(tin)} { opacity: 1; } ${pct(tout)} { opacity: 0; } 100% { opacity: 0; } }`
-  );
-  animationCss.push(`.${name} { animation: ${name} ${T}s step-end infinite; }`);
-  return name;
-}
-
-keyframes.push(`@keyframes stay { 0% { opacity: 1; } ${pct(hideT)} { opacity: 0; } 100% { opacity: 0; } }`);
-animationCss.push(`.stay { animation: stay ${T}s step-end infinite; }`);
-
-{
-  const vals = [`0% { transform: translateX(0px); opacity: 1; }`];
-  for (let i = 0; i < command.length; i++) {
-    vals.push(
-      `${pct(typeStart + i * typeStep)} { transform: translateX(${((i + 1) * CW).toFixed(2)}px); opacity: 1; }`
+function addCaret(baseline, length, start, step) {
+  const id = ++caretSeq;
+  const duration = length * step;
+  const values = [];
+  for (let k = 0; k < length; k++) {
+    values.push(
+      `${((k / length) * 100).toFixed(4)}% { transform: translateX(${((k + 1) * CW).toFixed(2)}px); }`
     );
   }
-  vals.push(`${pct(enterTime)} { transform: translateX(${(command.length * CW).toFixed(2)}px); opacity: 0; }`);
-  vals.push(`100% { transform: translateX(${(command.length * CW).toFixed(2)}px); opacity: 0; }`);
-  keyframes.push(`@keyframes caretMove { ${vals.join(" ")} }`);
-  animationCss.push(`.typeCaret { animation: caretMove ${T}s step-end infinite; }`);
+  values.push(`100% { transform: translateX(${(length * CW).toFixed(2)}px); }`);
+  keyframes.push(`@keyframes caretMove${id} { ${values.join(" ")} }`);
+  keyframes.push(`@keyframes caretShow${id} { from { opacity: 1; } to { opacity: 0; } }`);
+  cssRules.push(
+    `.caretMove${id} { animation: caretMove${id} ${duration.toFixed(3)}s step-end ${start.toFixed(3)}s forwards; }`
+  );
+  cssRules.push(
+    `.caretShow${id} { animation: caretShow${id} ${duration.toFixed(3)}s step-end ${start.toFixed(3)}s forwards; }`
+  );
+  return `<g class="typingCaret caretShow${id}"><rect class="caretMove${id}" x="${CMD_X0.toFixed(2)}" y="${baseline - 14}" width="8.8" height="17" fill="#cccccc"/></g>`;
 }
 
-{
-  const vals = [`0% { opacity: 0; }`];
-  let t = finalPromptT;
-  let on = true;
-  vals.push(`${pct(t)} { opacity: 1; }`);
-  t += 0.5;
-  while (t < hideT - 0.05) {
-    on = !on;
-    vals.push(`${pct(t)} { opacity: ${on ? 1 : 0}; }`);
-    t += 0.5;
-  }
-  vals.push(`${pct(hideT)} { opacity: 0; }`);
-  vals.push(`100% { opacity: 0; }`);
-  keyframes.push(`@keyframes finalCaret { ${vals.join(" ")} }`);
-  animationCss.push(`.blink { animation: finalCaret ${T}s step-end infinite; }`);
-}
+const appearStyle = (delay) => `class="appear" style="animation-delay:${delay.toFixed(3)}s"`;
 
-// SEAN block art (5 rows x 32 columns) with original timing
+// ---------------------------------------------------------------------------
+// Animated profile intro (original typing + SEAN reveal, one-shot)
+// ---------------------------------------------------------------------------
 const artRows = [
   "███████ ███████  █████  ███   ██",
   "██      ██      ██   ██ ████  ██",
@@ -193,94 +166,135 @@ function artRowSvg(row, rowIndex) {
   }
   return out;
 }
-const artSvg = artRows
-  .map((row, index) => {
-    const cls = addAppear(artStart[index], hideT);
-    return `<g class="${cls}">${artRowSvg(row, index)}</g>`;
-  })
-  .join("\n  ");
 
-const cmdX0 = PAD_L + 15 * CW;
-let cmdCharsSvg = "";
-for (let i = 0; i < command.length; i++) {
-  const ch = command[i];
+const heroParts = [
+  `<text x="${PAD_L}" y="65" fill="#cccccc">Microsoft Windows [Version 10.0.26200.10251]</text>`,
+  `<text x="${PAD_L}" y="88" fill="#cccccc">(c) Microsoft Corporation. All rights reserved.</text>`,
+  `<text x="${PAD_L}" y="134" fill="#cccccc" textLength="${PROMPT_WIDTH.toFixed(2)}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">${esc(PROMPT)}</text>`,
+];
+
+const introCommand = "type profile.txt";
+const introStart = 0.3;
+for (let i = 0; i < introCommand.length; i++) {
+  const ch = introCommand[i];
   if (ch === " ") continue;
-  const cls = addAppear(typeStart + i * typeStep, hideT);
-  cmdCharsSvg += `<text class="${cls}" x="${(cmdX0 + i * CW).toFixed(2)}" y="134" fill="#cccccc">${ch}</text>`;
+  heroParts.push(
+    `<text ${appearStyle(introStart + i * CHAR_STEP)} x="${(CMD_X0 + i * CW).toFixed(2)}" y="134" fill="#cccccc">${esc(ch)}</text>`
+  );
 }
+heroParts.push(addCaret(134, introCommand.length, introStart, CHAR_STEP));
 
-const cap1Cls = addAppear(cap1, hideT);
-const cap2Cls = addAppear(cap2, hideT);
-const finalPromptCls = addAppear(finalPromptT, hideT);
+const artBase = introStart + introCommand.length * CHAR_STEP + 0.08;
+artRows.forEach((row, index) => {
+  heroParts.push(
+    `<g ${appearStyle(artBase + index * 0.07)}>${artRowSvg(row, index)}</g>`
+  );
+});
+const caption1Time = artBase + 4 * 0.07 + 0.1;
+const caption2Time = caption1Time + 0.09;
+heroParts.push(
+  `<text ${appearStyle(caption1Time)} x="${PAD_L}" y="272" fill="#cccccc">Third-year Computer Science / Philippines</text>`
+);
+heroParts.push(
+  `<text ${appearStyle(caption2Time)} x="${PAD_L}" y="295" fill="#cccccc">RA!N SYSTEMS (branch of RA!N STUDIO) / Stellar Instawards grantee</text>`
+);
 
 // ---------------------------------------------------------------------------
-// Static transcript layout (single window, below the animated intro)
+// Static transcript layout with sequential reveal
 // ---------------------------------------------------------------------------
 const staticParts = [];
-let cursorTop = 49 + 14 * LH; // leave one blank row after the animated intro
+let layoutTop = 49 + 12 * LH; // first transcript line at baseline y=341
+let timeline = caption2Time + 0.16;
 
-function addLine(text, fill = "#cccccc") {
-  const baseline = cursorTop + 16;
-  if (text) {
+function addCommand(command) {
+  const baseline = layoutTop + 16;
+  staticParts.push(
+    `<text ${appearStyle(timeline)} x="${PAD_L}" y="${baseline}" fill="#cccccc" textLength="${PROMPT_WIDTH.toFixed(2)}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">${esc(PROMPT)}</text>`
+  );
+  const cmdStart = timeline + 0.1;
+  for (let i = 0; i < command.length; i++) {
+    const ch = command[i];
+    if (ch === " ") continue;
     staticParts.push(
-      `<text x="${PAD_L}" y="${baseline}" fill="${fill}" xml:space="preserve">${esc(text)}</text>`
+      `<text ${appearStyle(cmdStart + i * CHAR_STEP)} x="${(CMD_X0 + i * CW).toFixed(2)}" y="${baseline}" fill="#cccccc">${esc(ch)}</text>`
     );
   }
-  cursorTop += LH;
+  staticParts.push(addCaret(baseline, command.length, cmdStart, CHAR_STEP));
+  layoutTop += LH;
+  timeline = cmdStart + command.length * CHAR_STEP + 0.08;
 }
 
-function addTreeLine(prefix, text) {
-  const baseline = cursorTop + 16;
+function addBlank() {
+  layoutTop += LH;
+}
+
+function addOutput(text, { step = 0.045, fill = "#cccccc" } = {}) {
+  if (text) {
+    staticParts.push(
+      `<text ${appearStyle(timeline)} x="${PAD_L}" y="${layoutTop + 16}" fill="${fill}" xml:space="preserve">${esc(text)}</text>`
+    );
+    timeline += step;
+  }
+  layoutTop += LH;
+}
+
+function addTreeLine(prefix, text, step = 0.045) {
   staticParts.push(
-    `<text x="${PAD_L}" y="${baseline}" xml:space="preserve"><tspan fill="#6f6f6f">${esc(prefix)}</tspan><tspan fill="#cccccc">${esc(text)}</tspan></text>`
+    `<text ${appearStyle(timeline)} x="${PAD_L}" y="${layoutTop + 16}" xml:space="preserve"><tspan fill="#6f6f6f">${esc(prefix)}</tspan><tspan fill="#cccccc">${esc(text)}</tspan></text>`
   );
-  cursorTop += LH;
+  layoutTop += LH;
+  timeline += step;
 }
 
 function addPipeline(label, steps) {
-  const labelBaseline = cursorTop + 16;
+  const labelTime = timeline;
   staticParts.push(
-    `<text x="60" y="${labelBaseline}" fill="#cccccc" font-size="13" letter-spacing="1.2">${esc(label)}</text>`
+    `<text ${appearStyle(labelTime)} x="60" y="${layoutTop + 16}" fill="#cccccc" font-size="13" letter-spacing="1.2">${esc(label)}</text>`
   );
-  cursorTop += LH;
-  const boxTop = cursorTop + 2;
+  layoutTop += LH;
+  const boxTop = layoutTop + 2;
   const boxW = 216;
   const boxH = 44;
   const gap = 52;
   const startX = 60;
   const cy = boxTop + boxH / 2;
-  let out = "";
+
   steps.forEach((step, index) => {
+    const delay = labelTime + 0.06 + index * 0.09;
     const x = startX + index * (boxW + gap);
-    out += `<rect x="${x}" y="${boxTop}" width="${boxW}" height="${boxH}" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/>`;
-    out += `<text x="${x + 12}" y="${boxTop + 18}" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">${esc(step.title)}</text>`;
-    out += `<text x="${x + 12}" y="${boxTop + 34}" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">${esc(step.sub)}</text>`;
-    if (index < steps.length - 1) {
-      const lineStart = x + boxW + 6;
-      const nextX = x + boxW + gap;
-      const arrowTip = nextX - 5;
-      const arrowBase = nextX - 12;
-      out += `<line x1="${lineStart}" y1="${cy}" x2="${arrowBase}" y2="${cy}" stroke="#6f6f6f" stroke-width="1.3"/>`;
-      out += `<path d="M${arrowBase} ${cy - 4} L${arrowTip} ${cy} L${arrowBase} ${cy + 4} Z" fill="#8a8a8a"/>`;
+    let group = "";
+    if (index > 0) {
+      const prevRight = startX + (index - 1) * (boxW + gap) + boxW;
+      const lineStart = prevRight + 6;
+      const arrowTip = x - 5;
+      const arrowBase = x - 12;
+      group += `<line x1="${lineStart}" y1="${cy}" x2="${arrowBase}" y2="${cy}" stroke="#6f6f6f" stroke-width="1.3"/>`;
+      group += `<path d="M${arrowBase} ${cy - 4} L${arrowTip} ${cy} L${arrowBase} ${cy + 4} Z" fill="#8a8a8a"/>`;
     }
+    group += `<rect x="${x}" y="${boxTop}" width="${boxW}" height="${boxH}" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/>`;
+    group += `<text x="${x + 12}" y="${boxTop + 18}" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">${esc(step.title)}</text>`;
+    group += `<text x="${x + 12}" y="${boxTop + 34}" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">${esc(step.sub)}</text>`;
+    staticParts.push(`<g ${appearStyle(delay)}>${group}</g>`);
   });
-  staticParts.push(`<g>${out}</g>`);
-  cursorTop = boxTop + boxH + 14;
+
+  layoutTop = boxTop + boxH + 14;
+  timeline = labelTime + 0.06 + (steps.length - 1) * 0.09 + 0.08;
 }
 
-// Tree: projects
-addLine("C:\\Users\\sean> tree projects");
-addLine("");
-addLine("C:\\Users\\sean\\projects");
+// tree projects
+addCommand("tree projects");
+addBlank();
+addOutput("C:\\Users\\sean\\projects");
 addTreeLine("├── ", "INIT.AI");
 addTreeLine("│   └── ", "urban heat intelligence");
 addTreeLine("└── ", "tulay");
 addTreeLine("    └── ", "cross-border QR settlement");
-addLine("");
+addBlank();
+timeline += 0.1;
 
-// Boxed pipelines
-addLine("C:\\Users\\sean> type pipelines.txt");
-addLine("");
+// boxed pipelines
+addCommand("type pipelines.txt");
+addBlank();
 addPipeline("INIT.AI", [
   { title: "SATELLITE DATA", sub: "MODIS / SENTINEL-2" },
   { title: "HEAT INTELLIGENCE", sub: "HOTSPOTS / EXPOSURE" },
@@ -291,12 +305,13 @@ addPipeline("TULAY", [
   { title: "MILESTONE ESCROW", sub: "TRUSTLESS WORK" },
   { title: "QR PAYOUT", sub: "QR PH / GAIAN" },
 ]);
-addLine("");
+addBlank();
+timeline += 0.12;
 
-// Tree: stack
-addLine("C:\\Users\\sean> tree stack");
-addLine("");
-addLine("stack");
+// tree stack
+addCommand("tree stack");
+addBlank();
+addOutput("stack");
 addTreeLine("├── ", "languages");
 addTreeLine("│   └── ", "TypeScript / Python / Rust");
 addTreeLine("├── ", "web");
@@ -307,13 +322,14 @@ addTreeLine("│       ", "NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop")
 addTreeLine("└── ", "stellar");
 addTreeLine("    └── ", "Soroban / USDC / Smart Account Kit / Trustless Work");
 addTreeLine("        ", "Reflector / Fystack / Gaian");
-addLine("");
+addBlank();
+timeline += 0.1;
 
-// Activity signal chart
-addLine("C:\\Users\\sean> type activity.log");
+// activity command
+addCommand("type activity.log");
 
 // ---------------------------------------------------------------------------
-// Activity signal chart (inside the same command window)
+// Activity signal chart
 // ---------------------------------------------------------------------------
 const CHART_W = 866;
 const CHART_H = 292;
@@ -420,21 +436,22 @@ function buildChart() {
     <text x="520" y="278" fill="#cccccc" font-size="11.5">${esc(streakValue)}</text>`;
 }
 
-const chartTop = cursorTop + 4;
-cursorTop = chartTop + CHART_H + 10;
-const chartSvg = `<g transform="translate(${PAD_L}, ${chartTop})">${buildChart()}</g>`;
-staticParts.push(chartSvg);
+const chartTop = layoutTop + 4;
+layoutTop = chartTop + CHART_H + 10;
+const chartTime = timeline + 0.05;
+staticParts.push(
+  `<g class="fadeChart" style="animation-delay:${chartTime.toFixed(3)}s" transform="translate(${PAD_L}, ${chartTop})">${buildChart()}</g>`
+);
+timeline = chartTime + 0.5;
 
-// Final prompt with static block cursor
-const finalBaseline = cursorTop + 16;
+// final prompt with static cursor (no blinking / no looping)
+const finalTime = timeline + 0.08;
+const finalBaseline = layoutTop + 16;
 staticParts.push(
-  `<text x="${PAD_L}" y="${finalBaseline}" fill="#cccccc" textLength="${(14 * CW).toFixed(2)}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">${esc("C:\\Users\\sean>")}</text>`
+  `<g ${appearStyle(finalTime)}><text x="${PAD_L}" y="${finalBaseline}" fill="#cccccc" textLength="${PROMPT_WIDTH.toFixed(2)}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">${esc(PROMPT)}</text><rect x="${CMD_X0.toFixed(2)}" y="${finalBaseline - 14}" width="8.8" height="17" fill="#cccccc"/></g>`
 );
-staticParts.push(
-  `<rect x="${(PAD_L + 15 * CW).toFixed(2)}" y="${finalBaseline - 14}" width="8.8" height="17" fill="#cccccc"/>`
-);
-cursorTop += LH;
-const H = Math.ceil(cursorTop + 14);
+layoutTop += LH;
+const H = Math.ceil(layoutTop + 14);
 
 // ---------------------------------------------------------------------------
 // Window chrome
@@ -457,17 +474,19 @@ const titleBar = `<rect x="0" y="0" width="${W}" height="38" fill="#2b2b2b"/>
 const css = `
 text { font-family: ${FONT_FAMILY}; font-size: ${FS}px; }
 .ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
-.anim { }
-${animationCss.join("\n")}
+.appear { animation: appear 0.01s step-end both; }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+.fadeChart { animation: fadeIn 0.42s ease-out both; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.typingCaret { opacity: 0; }
+${cssRules.join("\n")}
 ${keyframes.join("\n")}
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; }
-  .typeCaret { opacity: 0 !important; }
-  .anim { opacity: 1 !important; }
+  .typingCaret { opacity: 0 !important; }
 }
 `;
 
-const promptText = "C:\\Users\\sean>";
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="windowTitle">
 <title id="windowTitle">Command Prompt window: SEAN, third-year Computer Science, Philippines, RA!N SYSTEMS, Stellar Instawards grantee; projects, stack, and activity signal trace</title>
 <defs>
@@ -480,20 +499,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" wid
 <g clip-path="url(#winClip)">
   ${titleBar}
   <rect x="0" y="38" width="${W}" height="${H - 38}" fill="#0c0c0c"/>
-
-  <!-- animated intro -->
-  <text class="stay anim" x="${PAD_L}" y="65" fill="#cccccc">Microsoft Windows [Version 10.0.26200.10251]</text>
-  <text class="stay anim" x="${PAD_L}" y="88" fill="#cccccc">(c) Microsoft Corporation. All rights reserved.</text>
-  <text class="stay anim" x="${PAD_L}" y="134" fill="#cccccc" textLength="${(14 * CW).toFixed(2)}" lengthAdjust="spacingAndGlyphs">${esc(promptText)}</text>
-  ${cmdCharsSvg}
-  <rect class="typeCaret" x="${cmdX0.toFixed(2)}" y="120" width="8.8" height="17" fill="#cccccc"/>
-  ${artSvg}
-  <text class="${cap1Cls} anim" x="${PAD_L}" y="272" fill="#cccccc">Third-year Computer Science / Philippines</text>
-  <text class="${cap2Cls} anim" x="${PAD_L}" y="295" fill="#cccccc">RA!N SYSTEMS (branch of RA!N STUDIO) / Stellar Instawards grantee</text>
-  <text class="${finalPromptCls} anim" x="${PAD_L}" y="341" fill="#cccccc" textLength="${(14 * CW).toFixed(2)}" lengthAdjust="spacingAndGlyphs">${esc(promptText)}</text>
-  <rect class="blink anim" x="${cmdX0.toFixed(2)}" y="327" width="8.8" height="17" fill="#cccccc"/>
-
-  <!-- static transcript -->
+  ${heroParts.join("\n  ")}
   ${staticParts.join("\n  ")}
 </g>
 </svg>
@@ -502,5 +508,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" wid
 await mkdir(path.dirname(outputPath), { recursive: true });
 await writeFile(outputPath, svg, "utf8");
 console.log(
-  `Wrote ${outputPath}: height ${H}px, ${total} contributions, ${activeDays} active days, peak week ${bestWeek.start} (${bestWeek.sum}), longest streak ${streak.length} days`
+  `Wrote ${outputPath}: height ${H}px, animation finishes at ${finalTime.toFixed(2)}s, ${total} contributions, ${activeDays} active days, peak week ${bestWeek.start} (${bestWeek.sum}), longest streak ${streak.length} days`
 );
