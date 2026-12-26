@@ -8,31 +8,31 @@
   <style>
 text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-size: 16.5px; }
 .ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
-.appear { animation: appear 0.01s step-end both; }
+.appear { animation: appear 0.01s linear both; }
 @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
 .fadeChart { animation: fadeIn 0.42s ease-out both; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 .typingCaret { opacity: 0; }
 .caretMove1 { animation: caretMove1 0.560s step-end 0.300s forwards; }
-.caretShow1 { animation: caretShow1 0.560s step-end 0.300s forwards; }
+.caretShow1 { animation: caretShow1 0.560s linear 0.300s forwards; }
 .caretMove2 { animation: caretMove2 0.455s step-end 1.670s forwards; }
-.caretShow2 { animation: caretShow2 0.455s step-end 1.670s forwards; }
+.caretShow2 { animation: caretShow2 0.455s linear 1.670s forwards; }
 .caretMove3 { animation: caretMove3 0.630s step-end 2.630s forwards; }
-.caretShow3 { animation: caretShow3 0.630s step-end 2.630s forwards; }
+.caretShow3 { animation: caretShow3 0.630s linear 2.630s forwards; }
 .caretMove4 { animation: caretMove4 0.350s step-end 4.200s forwards; }
-.caretShow4 { animation: caretShow4 0.350s step-end 4.200s forwards; }
+.caretShow4 { animation: caretShow4 0.350s linear 4.200s forwards; }
 .caretMove5 { animation: caretMove5 0.595s step-end 5.325s forwards; }
-.caretShow5 { animation: caretShow5 0.595s step-end 5.325s forwards; }
+.caretShow5 { animation: caretShow5 0.595s linear 5.325s forwards; }
 @keyframes caretMove1 { 0.0000% { transform: translateX(9.08px); } 6.2500% { transform: translateX(18.16px); } 12.5000% { transform: translateX(27.24px); } 18.7500% { transform: translateX(36.32px); } 25.0000% { transform: translateX(45.40px); } 31.2500% { transform: translateX(54.48px); } 37.5000% { transform: translateX(63.56px); } 43.7500% { transform: translateX(72.64px); } 50.0000% { transform: translateX(81.72px); } 56.2500% { transform: translateX(90.80px); } 62.5000% { transform: translateX(99.88px); } 68.7500% { transform: translateX(108.96px); } 75.0000% { transform: translateX(118.04px); } 81.2500% { transform: translateX(127.12px); } 87.5000% { transform: translateX(136.20px); } 93.7500% { transform: translateX(145.28px); } 100% { transform: translateX(145.28px); } }
-@keyframes caretShow1 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretShow1 { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes caretMove2 { 0.0000% { transform: translateX(9.08px); } 7.6923% { transform: translateX(18.16px); } 15.3846% { transform: translateX(27.24px); } 23.0769% { transform: translateX(36.32px); } 30.7692% { transform: translateX(45.40px); } 38.4615% { transform: translateX(54.48px); } 46.1538% { transform: translateX(63.56px); } 53.8462% { transform: translateX(72.64px); } 61.5385% { transform: translateX(81.72px); } 69.2308% { transform: translateX(90.80px); } 76.9231% { transform: translateX(99.88px); } 84.6154% { transform: translateX(108.96px); } 92.3077% { transform: translateX(118.04px); } 100% { transform: translateX(118.04px); } }
-@keyframes caretShow2 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretShow2 { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes caretMove3 { 0.0000% { transform: translateX(9.08px); } 5.5556% { transform: translateX(18.16px); } 11.1111% { transform: translateX(27.24px); } 16.6667% { transform: translateX(36.32px); } 22.2222% { transform: translateX(45.40px); } 27.7778% { transform: translateX(54.48px); } 33.3333% { transform: translateX(63.56px); } 38.8889% { transform: translateX(72.64px); } 44.4444% { transform: translateX(81.72px); } 50.0000% { transform: translateX(90.80px); } 55.5556% { transform: translateX(99.88px); } 61.1111% { transform: translateX(108.96px); } 66.6667% { transform: translateX(118.04px); } 72.2222% { transform: translateX(127.12px); } 77.7778% { transform: translateX(136.20px); } 83.3333% { transform: translateX(145.28px); } 88.8889% { transform: translateX(154.36px); } 94.4444% { transform: translateX(163.44px); } 100% { transform: translateX(163.44px); } }
-@keyframes caretShow3 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretShow3 { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes caretMove4 { 0.0000% { transform: translateX(9.08px); } 10.0000% { transform: translateX(18.16px); } 20.0000% { transform: translateX(27.24px); } 30.0000% { transform: translateX(36.32px); } 40.0000% { transform: translateX(45.40px); } 50.0000% { transform: translateX(54.48px); } 60.0000% { transform: translateX(63.56px); } 70.0000% { transform: translateX(72.64px); } 80.0000% { transform: translateX(81.72px); } 90.0000% { transform: translateX(90.80px); } 100% { transform: translateX(90.80px); } }
-@keyframes caretShow4 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretShow4 { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes caretMove5 { 0.0000% { transform: translateX(9.08px); } 5.8824% { transform: translateX(18.16px); } 11.7647% { transform: translateX(27.24px); } 17.6471% { transform: translateX(36.32px); } 23.5294% { transform: translateX(45.40px); } 29.4118% { transform: translateX(54.48px); } 35.2941% { transform: translateX(63.56px); } 41.1765% { transform: translateX(72.64px); } 47.0588% { transform: translateX(81.72px); } 52.9412% { transform: translateX(90.80px); } 58.8235% { transform: translateX(99.88px); } 64.7059% { transform: translateX(108.96px); } 70.5882% { transform: translateX(118.04px); } 76.4706% { transform: translateX(127.12px); } 82.3529% { transform: translateX(136.20px); } 88.2353% { transform: translateX(145.28px); } 94.1176% { transform: translateX(154.36px); } 100% { transform: translateX(154.36px); } }
-@keyframes caretShow5 { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caretShow5 { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; }
   .typingCaret { opacity: 0 !important; }

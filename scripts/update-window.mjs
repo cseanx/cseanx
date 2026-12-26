@@ -125,12 +125,12 @@ function addCaret(baseline, length, start, step) {
   }
   values.push(`100% { transform: translateX(${(length * CW).toFixed(2)}px); }`);
   keyframes.push(`@keyframes caretMove${id} { ${values.join(" ")} }`);
-  keyframes.push(`@keyframes caretShow${id} { from { opacity: 1; } to { opacity: 0; } }`);
+  keyframes.push(`@keyframes caretShow${id} { 0%, 99.5% { opacity: 1; } 100% { opacity: 0; } }`);
   cssRules.push(
     `.caretMove${id} { animation: caretMove${id} ${duration.toFixed(3)}s step-end ${start.toFixed(3)}s forwards; }`
   );
   cssRules.push(
-    `.caretShow${id} { animation: caretShow${id} ${duration.toFixed(3)}s step-end ${start.toFixed(3)}s forwards; }`
+    `.caretShow${id} { animation: caretShow${id} ${duration.toFixed(3)}s linear ${start.toFixed(3)}s forwards; }`
   );
   return `<g class="typingCaret caretShow${id}"><rect class="caretMove${id}" x="${CMD_X0.toFixed(2)}" y="${baseline - 14}" width="8.8" height="17" fill="#cccccc"/></g>`;
 }
@@ -474,7 +474,7 @@ const titleBar = `<rect x="0" y="0" width="${W}" height="38" fill="#2b2b2b"/>
 const css = `
 text { font-family: ${FONT_FAMILY}; font-size: ${FS}px; }
 .ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
-.appear { animation: appear 0.01s step-end both; }
+.appear { animation: appear 0.01s linear both; }
 @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
 .fadeChart { animation: fadeIn 0.42s ease-out both; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
