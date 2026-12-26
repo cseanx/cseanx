@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1174" width="900" height="1174" role="img" aria-label="Command Prompt transcript for Sean: about, INIT.AI, Tulay, engineering stack, and 12-month activity signal trace">
+  <defs>
+    <clipPath id="transcriptClip"><rect width="900" height="1174" rx="8"/></clipPath>
+    <style>
+      text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-size: 16.5px; }
+      .ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
+    </style>
+  </defs>
+  <g clip-path="url(#transcriptClip)">
+    <rect x="0" y="0" width="900" height="38" fill="#2b2b2b"/>
+  <path d="M12 5 H186 Q194 5 194 13 V38 H4 V13 Q4 5 12 5 Z" fill="#191919"/>
+  <g transform="translate(15,14.5) scale(0.875)">
+    <rect x="1.5" y="2.5" width="13" height="11" rx="1.2" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+    <path d="M4.6 6.2l2.4 2-2.4 2" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+    <path d="M8.4 10.2h3" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+  </g>
+  <text class="ui" x="36" y="25.3" fill="#f2f2f2">Command Prompt</text>
+  <g transform="translate(174,16.5)"><path d="M1 1l8 8M9 1L1 9" fill="none" stroke="#e0e0e0" stroke-width="1.2"/></g>
+  <g transform="translate(205,15.5)"><path d="M6 1v10M1 6h10" fill="none" stroke="#c9c9c9" stroke-width="1.2"/></g>
+  <g transform="translate(228,15.5)"><path d="M2 4.5L6 8.5l4-4" fill="none" stroke="#c9c9c9" stroke-width="1.2"/></g>
+  <g transform="translate(784.5,13.5) scale(0.9167)"><path d="M1 6h10" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+  <g transform="translate(828.5,13.5) scale(0.9167)"><rect x="1.5" y="1.5" width="9" height="9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+  <g transform="translate(872.5,13.5) scale(0.9167)"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+    <rect x="0" y="38" width="900" height="1136" fill="#0c0c0c"/>
+    <text x="17" y="65" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type about.txt</text>
+    <text x="17" y="88" fill="#cccccc" xml:space="preserve">I build systems that turn data into decisions - applied AI, geospatial</text>
+    <text x="17" y="111" fill="#cccccc" xml:space="preserve">intelligence, and settlement infrastructure on Stellar.</text>
+    <text x="17" y="157" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; cd projects\INIT.AI</text>
+    <text x="17" y="180" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects\INIT.AI&gt; type README.md</text>
+    <text x="17" y="203" fill="#cccccc" xml:space="preserve">Urban heat intelligence for Philippine cities.</text>
+    <text x="17" y="226" fill="#cccccc" xml:space="preserve">NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop -&gt; barangay-level</text>
+    <text x="17" y="249" fill="#cccccc" xml:space="preserve">heat hotspots, canopy and exposure metrics, mitigation recommendations.</text>
+    <text x="17" y="272" fill="#cccccc" xml:space="preserve">Reports attested on a Soroban registry on Stellar Testnet.</text>
+    <text x="17" y="295" fill="#cccccc" xml:space="preserve">links: initai.site / docs.initai.site / source</text>
+    <text x="17" y="341" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects\INIT.AI&gt; cd ..\tulay</text>
+    <text x="17" y="364" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects\tulay&gt; type README.md</text>
+    <text x="17" y="387" fill="#cccccc" xml:space="preserve">USDC locked in passkey-authorized milestone escrow -&gt; local QR payout.</text>
+    <text x="17" y="410" fill="#cccccc" xml:space="preserve">QR Ph live on testnet; VietQR, PromptPay, and Pix wired as ready corridors.</text>
+    <text x="17" y="433" fill="#cccccc" xml:space="preserve">Trustless Work / Reflector SEP-40 / Fystack MPC / Gaian.</text>
+    <text x="17" y="456" fill="#cccccc" xml:space="preserve">Built by RA!N SYSTEMS for Stellar Build Your Bridge 2026.</text>
+    <text x="17" y="479" fill="#cccccc" xml:space="preserve">links: source</text>
+    <text x="17" y="525" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects\tulay&gt; cd ..\..</text>
+    <text x="17" y="548" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type stack.txt</text>
+    <text x="17" y="571" fill="#cccccc" xml:space="preserve">LANGUAGES   TypeScript / Python / Rust</text>
+    <text x="17" y="594" fill="#cccccc" xml:space="preserve">WEB         React / Next.js / Vite / Tailwind CSS / FastAPI</text>
+    <text x="17" y="617" fill="#cccccc" xml:space="preserve">DATA        PostgreSQL/PostGIS / Neon / SQLite / SQLAlchemy / Drizzle ORM</text>
+    <text x="17" y="640" fill="#cccccc" xml:space="preserve">            NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop</text>
+    <text x="17" y="663" fill="#cccccc" xml:space="preserve">STELLAR     Soroban / USDC / Smart Account Kit / Trustless Work</text>
+    <text x="17" y="686" fill="#cccccc" xml:space="preserve">            Reflector / Fystack / Gaian</text>
+    <text x="17" y="732" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type activity.log</text>
+    <text x="17" y="1061" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; start links</text>
+    <text x="17" y="1084" fill="#cccccc" xml:space="preserve">linkedin.com/in/cseanxdev</text>
+    <text x="17" y="1107" fill="#cccccc" xml:space="preserve">leetcode.com/u/cseanx/</text>
+    <text x="17" y="1153" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs">C:\Users\sean&gt;</text>
+    <rect x="153.20" y="1139" width="8.8" height="17" fill="#cccccc"/>
+    <g transform="translate(17, 743.0)">
+    <defs>
+      <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <line x1="0" y1="0" x2="0" y2="6" stroke="#8a8a8a" stroke-opacity="0.16" stroke-width="2"/>
+      </pattern>
+    </defs>
+    <rect x="0.5" y="0.5" width="865" height="291" rx="8" fill="#0c0c0c" stroke="#2b2b2b"/>
+    <text x="24" y="32" fill="#8a8a8a" font-size="12" letter-spacing="1.5">ACTIVITY.SIGNAL / LAST 12 MONTHS</text>
+    <text x="842" y="32" text-anchor="end" fill="#cccccc" font-size="12">675 CONTRIBUTIONS / 65 ACTIVE DAYS</text>
+    <line x1="24" y1="46" x2="842" y2="46" stroke="#1f1f1f"/>
+    <line x1="62.0" y1="68" x2="62.0" y2="198" stroke="#161616"/>
+      <line x1="85.2" y1="68" x2="85.2" y2="198" stroke="#161616"/>
+      <line x1="150.5" y1="68" x2="150.5" y2="198" stroke="#161616"/>
+      <line x1="209.6" y1="68" x2="209.6" y2="198" stroke="#161616"/>
+      <line x1="274.9" y1="68" x2="274.9" y2="198" stroke="#161616"/>
+      <line x1="338.2" y1="68" x2="338.2" y2="198" stroke="#161616"/>
+      <line x1="403.5" y1="68" x2="403.5" y2="198" stroke="#161616"/>
+      <line x1="466.8" y1="68" x2="466.8" y2="198" stroke="#161616"/>
+      <line x1="532.1" y1="68" x2="532.1" y2="198" stroke="#161616"/>
+      <line x1="597.5" y1="68" x2="597.5" y2="198" stroke="#161616"/>
+      <line x1="660.7" y1="68" x2="660.7" y2="198" stroke="#161616"/>
+      <line x1="726.1" y1="68" x2="726.1" y2="198" stroke="#161616"/>
+      <line x1="789.3" y1="68" x2="789.3" y2="198" stroke="#161616"/>
+    <line x1="62" y1="68.0" x2="842" y2="68.0" stroke="#181818" stroke-width="1"/>
+      <line x1="62" y1="133.0" x2="842" y2="133.0" stroke="#181818" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="62" y1="198.0" x2="842" y2="198.0" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="54" y="71.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">148</text>
+      <text x="54" y="136.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">74</text>
+      <text x="54" y="201.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">0</text>
+    <g fill="#8a8a8a" fill-opacity="0.25"><path d="M325.5,191.9 H327.6 V198 H325.5 Z M365.6,194.5 H367.7 V198 H365.6 Z M367.7,197.1 H369.8 V198 H367.7 Z M369.8,197.1 H371.9 V198 H369.8 Z M422.5,195.4 H424.6 V198 H422.5 Z M430.9,196.2 H433.0 V198 H430.9 Z M445.7,194.5 H447.8 V198 H445.7 Z M536.3,193.6 H538.4 V198 H536.3 Z M544.8,176.0 H546.9 V198 H544.8 Z M546.9,192.7 H549.0 V198 H546.9 Z M563.7,170.8 H565.8 V198 H563.7 Z M565.8,196.2 H567.9 V198 H565.8 Z M567.9,196.2 H570.1 V198 H567.9 Z M570.1,175.2 H572.2 V198 H570.1 Z M572.2,185.7 H574.3 V198 H572.2 Z M574.3,194.5 H576.4 V198 H574.3 Z M576.4,196.2 H578.5 V198 H576.4 Z M578.5,196.2 H580.6 V198 H578.5 Z M580.6,187.5 H582.7 V198 H580.6 Z M582.7,196.2 H584.8 V198 H582.7 Z M584.8,190.1 H586.9 V198 H584.8 Z M589.0,196.2 H591.1 V198 H589.0 Z M593.2,196.2 H595.4 V198 H593.2 Z M595.4,181.3 H597.5 V198 H595.4 Z M599.6,196.2 H601.7 V198 H599.6 Z M608.0,196.2 H610.1 V198 H608.0 Z M624.9,191.0 H627.0 V198 H624.9 Z M641.7,193.6 H643.8 V198 H641.7 Z M662.8,183.9 H664.9 V198 H662.8 Z M683.9,196.2 H686.0 V198 H683.9 Z M694.4,196.2 H696.5 V198 H694.4 Z M696.5,197.1 H698.6 V198 H696.5 Z M717.6,193.6 H719.7 V198 H717.6 Z M719.7,184.8 H721.8 V198 H719.7 Z M723.9,183.9 H726.1 V198 H723.9 Z M726.1,188.3 H728.2 V198 H726.1 Z M728.2,195.4 H730.3 V198 H728.2 Z M730.3,193.6 H732.4 V198 H730.3 Z M740.8,194.5 H742.9 V198 H740.8 Z M742.9,196.2 H745.0 V198 H742.9 Z M753.5,184.8 H755.6 V198 H753.5 Z M755.6,192.7 H757.7 V198 H755.6 Z M764.0,197.1 H766.1 V198 H764.0 Z M770.3,195.4 H772.4 V198 H770.3 Z M772.4,196.2 H774.5 V198 H772.4 Z M776.6,196.2 H778.8 V198 H776.6 Z M778.8,197.1 H780.9 V198 H778.8 Z M783.0,187.5 H785.1 V198 H783.0 Z M795.6,162.0 H797.7 V198 H795.6 Z M797.7,187.5 H799.8 V198 H797.7 Z M804.1,142.7 H806.2 V198 H804.1 Z M806.2,183.1 H808.3 V198 H806.2 Z M810.4,189.2 H812.5 V198 H810.4 Z M812.5,185.7 H814.6 V198 H812.5 Z M814.6,186.6 H816.7 V198 H814.6 Z M816.7,191.0 H818.8 V198 H816.7 Z M818.8,142.7 H820.9 V198 H818.8 Z M820.9,179.6 H823.0 V198 H820.9 Z M823.0,181.3 H825.1 V198 H823.0 Z M825.1,190.1 H827.2 V198 H825.1 Z M827.2,184.8 H829.4 V198 H827.2 Z M829.4,191.9 H831.5 V198 H829.4 Z M835.7,180.4 H837.8 V198 H835.7 Z M837.8,190.1 H839.9 V198 H837.8 Z M839.9,192.7 H842.0 V198 H839.9 Z"/></g>
+    <path d="M62.0,198.0 H76.8 L76.8,198.0 H91.5 L91.5,198.0 H106.3 L106.3,198.0 H121.0 L121.0,198.0 H135.8 L135.8,198.0 H150.5 L150.5,198.0 H165.3 L165.3,198.0 H180.1 L180.1,198.0 H194.8 L194.8,198.0 H209.6 L209.6,198.0 H224.3 L224.3,198.0 H239.1 L239.1,198.0 H253.8 L253.8,198.0 H268.6 L268.6,198.0 H283.4 L283.4,198.0 H298.1 L298.1,198.0 H312.9 L312.9,191.9 H327.6 L327.6,198.0 H342.4 L342.4,198.0 H357.1 L357.1,192.7 H371.9 L371.9,198.0 H386.6 L386.6,198.0 H401.4 L401.4,198.0 H416.2 L416.2,195.4 H430.9 L430.9,196.2 H445.7 L445.7,194.5 H460.4 L460.4,198.0 H475.2 L475.2,198.0 H489.9 L489.9,198.0 H504.7 L504.7,198.0 H519.5 L519.5,198.0 H534.2 L534.2,166.4 H549.0 L549.0,198.0 H563.7 L563.7,126.9 H578.5 L578.5,174.3 H593.2 L593.2,177.8 H608.0 L608.0,196.2 H622.8 L622.8,191.0 H637.5 L637.5,193.6 H652.3 L652.3,183.9 H667.0 L667.0,198.0 H681.8 L681.8,194.5 H696.5 L696.5,197.1 H711.3 L711.3,166.4 H726.1 L726.1,181.3 H740.8 L740.8,179.6 H755.6 L755.6,191.9 H770.3 L770.3,180.4 H785.1 L785.1,151.4 H799.8 L799.8,106.6 H814.6 L814.6,68.0 H829.4 L829.4,161.1 H842.0 V198 H62 Z" fill="url(#hatch)"/>
+    <path d="M62.0,198.0 H76.8 L76.8,198.0 H91.5 L91.5,198.0 H106.3 L106.3,198.0 H121.0 L121.0,198.0 H135.8 L135.8,198.0 H150.5 L150.5,198.0 H165.3 L165.3,198.0 H180.1 L180.1,198.0 H194.8 L194.8,198.0 H209.6 L209.6,198.0 H224.3 L224.3,198.0 H239.1 L239.1,198.0 H253.8 L253.8,198.0 H268.6 L268.6,198.0 H283.4 L283.4,198.0 H298.1 L298.1,198.0 H312.9 L312.9,191.9 H327.6 L327.6,198.0 H342.4 L342.4,198.0 H357.1 L357.1,192.7 H371.9 L371.9,198.0 H386.6 L386.6,198.0 H401.4 L401.4,198.0 H416.2 L416.2,195.4 H430.9 L430.9,196.2 H445.7 L445.7,194.5 H460.4 L460.4,198.0 H475.2 L475.2,198.0 H489.9 L489.9,198.0 H504.7 L504.7,198.0 H519.5 L519.5,198.0 H534.2 L534.2,166.4 H549.0 L549.0,198.0 H563.7 L563.7,126.9 H578.5 L578.5,174.3 H593.2 L593.2,177.8 H608.0 L608.0,196.2 H622.8 L622.8,191.0 H637.5 L637.5,193.6 H652.3 L652.3,183.9 H667.0 L667.0,198.0 H681.8 L681.8,194.5 H696.5 L696.5,197.1 H711.3 L711.3,166.4 H726.1 L726.1,181.3 H740.8 L740.8,179.6 H755.6 L755.6,191.9 H770.3 L770.3,180.4 H785.1 L785.1,151.4 H799.8 L799.8,106.6 H814.6 L814.6,68.0 H829.4 L829.4,161.1 H842.0" fill="none" stroke="#e8e8e8" stroke-width="1.9" stroke-linejoin="miter"/>
+    <circle cx="814.6" cy="68.0" r="3" fill="#0c0c0c" stroke="#f2f2f2" stroke-width="1.8"/>
+    <line x1="85.2" y1="198" x2="85.2" y2="202.0" stroke="#3a3a3a"/>
+      <text x="85.2" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JAN</text>
+      <line x1="150.5" y1="198" x2="150.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="150.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">FEB</text>
+      <line x1="209.6" y1="198" x2="209.6" y2="202.0" stroke="#3a3a3a"/>
+      <text x="209.6" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">MAR</text>
+      <line x1="274.9" y1="198" x2="274.9" y2="202.0" stroke="#3a3a3a"/>
+      <text x="274.9" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">APR</text>
+      <line x1="338.2" y1="198" x2="338.2" y2="202.0" stroke="#3a3a3a"/>
+      <text x="338.2" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">MAY</text>
+      <line x1="403.5" y1="198" x2="403.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="403.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JUN</text>
+      <line x1="466.8" y1="198" x2="466.8" y2="202.0" stroke="#3a3a3a"/>
+      <text x="466.8" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JUL</text>
+      <line x1="532.1" y1="198" x2="532.1" y2="202.0" stroke="#3a3a3a"/>
+      <text x="532.1" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">AUG</text>
+      <line x1="597.5" y1="198" x2="597.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="597.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">SEP</text>
+      <line x1="660.7" y1="198" x2="660.7" y2="202.0" stroke="#3a3a3a"/>
+      <text x="660.7" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">OCT</text>
+      <line x1="726.1" y1="198" x2="726.1" y2="202.0" stroke="#3a3a3a"/>
+      <text x="726.1" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">NOV</text>
+      <line x1="789.3" y1="198" x2="789.3" y2="202.0" stroke="#3a3a3a"/>
+      <text x="789.3" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">DEC</text>
+    <line x1="24" y1="236" x2="842" y2="236" stroke="#1f1f1f"/>
+    <text x="24" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">PEAK DAY</text>
+    <text x="24" y="278" fill="#cccccc" font-size="11.5">2026-12-08 / 63</text>
+    <text x="260" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">PEAK WEEK</text>
+    <text x="260" y="278" fill="#cccccc" font-size="11.5">2026-12-13 / 148</text>
+    <text x="520" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">LONGEST STREAK</text>
+    <text x="520" y="278" fill="#cccccc" font-size="11.5">11 DAYS / 08-16..08-26</text>
+  </g>
+  </g>
+</svg>

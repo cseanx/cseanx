@@ -1,4 +1,4 @@
-name: Update activity graph
+name: Update terminal transcript
 
 on:
   schedule:
@@ -6,14 +6,14 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "scripts/update-activity.mjs"
-      - ".github/workflows/update-activity.yml"
+      - "scripts/update-transcript.mjs"
+      - ".github/workflows/update-transcript.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-activity
+  group: update-transcript
   cancel-in-progress: false
 
 jobs:
@@ -28,17 +28,17 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate activity graph
-        run: node scripts/update-activity.mjs
+      - name: Generate terminal transcript
+        run: node scripts/update-transcript.mjs
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
+          git add assets/cmd-transcript.svg
           if git diff --cached --quiet; then
-            echo "No activity changes."
+            echo "No transcript changes."
           else
-            git commit -m "Update activity graph"
+            git commit -m "Update terminal transcript"
             git push
           fi
