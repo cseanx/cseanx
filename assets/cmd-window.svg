@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1478" width="900" height="1478" role="img" aria-labelledby="windowTitle">
+<title id="windowTitle">Command Prompt window: SEAN, third-year Computer Science, Philippines, RA!N SYSTEMS, Stellar Instawards grantee; projects, stack, and activity signal trace</title>
+<defs>
+  <clipPath id="winClip"><rect width="900" height="1478" rx="8"/></clipPath>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#8a8a8a" stroke-opacity="0.16" stroke-width="2"/>
+  </pattern>
+  <style>
+text { font-family: Consolas, 'Cascadia Mono', 'Courier New', monospace; font-size: 16.5px; }
+.ui { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; }
+.anim { }
+.stay { animation: stay 10.5s step-end infinite; }
+.typeCaret { animation: caretMove 10.5s step-end infinite; }
+.blink { animation: finalCaret 10.5s step-end infinite; }
+.a1 { animation: a1 10.5s step-end infinite; }
+.a2 { animation: a2 10.5s step-end infinite; }
+.a3 { animation: a3 10.5s step-end infinite; }
+.a4 { animation: a4 10.5s step-end infinite; }
+.a5 { animation: a5 10.5s step-end infinite; }
+.a6 { animation: a6 10.5s step-end infinite; }
+.a7 { animation: a7 10.5s step-end infinite; }
+.a8 { animation: a8 10.5s step-end infinite; }
+.a9 { animation: a9 10.5s step-end infinite; }
+.a10 { animation: a10 10.5s step-end infinite; }
+.a11 { animation: a11 10.5s step-end infinite; }
+.a12 { animation: a12 10.5s step-end infinite; }
+.a13 { animation: a13 10.5s step-end infinite; }
+.a14 { animation: a14 10.5s step-end infinite; }
+.a15 { animation: a15 10.5s step-end infinite; }
+.a16 { animation: a16 10.5s step-end infinite; }
+.a17 { animation: a17 10.5s step-end infinite; }
+.a18 { animation: a18 10.5s step-end infinite; }
+.a19 { animation: a19 10.5s step-end infinite; }
+.a20 { animation: a20 10.5s step-end infinite; }
+.a21 { animation: a21 10.5s step-end infinite; }
+.a22 { animation: a22 10.5s step-end infinite; }
+.a23 { animation: a23 10.5s step-end infinite; }
+@keyframes stay { 0% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes caretMove { 0% { transform: translateX(0px); opacity: 1; } 4.7619% { transform: translateX(9.08px); opacity: 1; } 5.5238% { transform: translateX(18.16px); opacity: 1; } 6.2857% { transform: translateX(27.24px); opacity: 1; } 7.0476% { transform: translateX(36.32px); opacity: 1; } 7.8095% { transform: translateX(45.40px); opacity: 1; } 8.5714% { transform: translateX(54.48px); opacity: 1; } 9.3333% { transform: translateX(63.56px); opacity: 1; } 10.0952% { transform: translateX(72.64px); opacity: 1; } 10.8571% { transform: translateX(81.72px); opacity: 1; } 11.6190% { transform: translateX(90.80px); opacity: 1; } 12.3810% { transform: translateX(99.88px); opacity: 1; } 13.1429% { transform: translateX(108.96px); opacity: 1; } 13.9048% { transform: translateX(118.04px); opacity: 1; } 14.6667% { transform: translateX(127.12px); opacity: 1; } 15.4286% { transform: translateX(136.20px); opacity: 1; } 16.1905% { transform: translateX(145.28px); opacity: 1; } 17.5238% { transform: translateX(145.28px); opacity: 0; } 100% { transform: translateX(145.28px); opacity: 0; } }
+@keyframes finalCaret { 0% { opacity: 0; } 25.9048% { opacity: 1; } 30.6667% { opacity: 0; } 35.4286% { opacity: 1; } 40.1905% { opacity: 0; } 44.9524% { opacity: 1; } 49.7143% { opacity: 0; } 54.4762% { opacity: 1; } 59.2381% { opacity: 0; } 64.0000% { opacity: 1; } 68.7619% { opacity: 0; } 73.5238% { opacity: 1; } 78.2857% { opacity: 0; } 83.0476% { opacity: 1; } 87.8095% { opacity: 0; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a1 { 0% { opacity: 0; } 18.5714% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a2 { 0% { opacity: 0; } 19.3333% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a3 { 0% { opacity: 0; } 20.0952% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a4 { 0% { opacity: 0; } 20.8571% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a5 { 0% { opacity: 0; } 21.6190% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a6 { 0% { opacity: 0; } 4.7619% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a7 { 0% { opacity: 0; } 5.5238% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a8 { 0% { opacity: 0; } 6.2857% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a9 { 0% { opacity: 0; } 7.0476% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a10 { 0% { opacity: 0; } 8.5714% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a11 { 0% { opacity: 0; } 9.3333% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a12 { 0% { opacity: 0; } 10.0952% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a13 { 0% { opacity: 0; } 10.8571% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a14 { 0% { opacity: 0; } 11.6190% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a15 { 0% { opacity: 0; } 12.3810% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a16 { 0% { opacity: 0; } 13.1429% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a17 { 0% { opacity: 0; } 13.9048% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a18 { 0% { opacity: 0; } 14.6667% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a19 { 0% { opacity: 0; } 15.4286% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a20 { 0% { opacity: 0; } 16.1905% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a21 { 0% { opacity: 0; } 23.1429% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a22 { 0% { opacity: 0; } 24.3810% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes a23 { 0% { opacity: 0; } 25.9048% { opacity: 1; } 90.9524% { opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .typeCaret { opacity: 0 !important; }
+  .anim { opacity: 1 !important; }
+}
+</style>
+</defs>
+<g clip-path="url(#winClip)">
+  <rect x="0" y="0" width="900" height="38" fill="#2b2b2b"/>
+  <path d="M12 5 H186 Q194 5 194 13 V38 H4 V13 Q4 5 12 5 Z" fill="#191919"/>
+  <g transform="translate(15,14.5) scale(0.875)">
+    <rect x="1.5" y="2.5" width="13" height="11" rx="1.2" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+    <path d="M4.6 6.2l2.4 2-2.4 2" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+    <path d="M8.4 10.2h3" fill="none" stroke="#d9d9d9" stroke-width="1.1"/>
+  </g>
+  <text class="ui" x="36" y="25.3" fill="#f2f2f2">Command Prompt</text>
+  <g transform="translate(174,16.5)"><path d="M1 1l8 8M9 1L1 9" fill="none" stroke="#e0e0e0" stroke-width="1.2"/></g>
+  <g transform="translate(205,15.5)"><path d="M6 1v10M1 6h10" fill="none" stroke="#c9c9c9" stroke-width="1.2"/></g>
+  <g transform="translate(228,15.5)"><path d="M2 4.5L6 8.5l4-4" fill="none" stroke="#c9c9c9" stroke-width="1.2"/></g>
+  <g transform="translate(784.5,13.5) scale(0.9167)"><path d="M1 6h10" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+  <g transform="translate(828.5,13.5) scale(0.9167)"><rect x="1.5" y="1.5" width="9" height="9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+  <g transform="translate(872.5,13.5) scale(0.9167)"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9" fill="none" stroke="#d6d6d6" stroke-width="1.1"/></g>
+  <rect x="0" y="38" width="900" height="1440" fill="#0c0c0c"/>
+
+  <!-- animated intro -->
+  <text class="stay anim" x="17" y="65" fill="#cccccc">Microsoft Windows [Version 10.0.26200.10251]</text>
+  <text class="stay anim" x="17" y="88" fill="#cccccc">(c) Microsoft Corporation. All rights reserved.</text>
+  <text class="stay anim" x="17" y="134" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs">C:\Users\sean&gt;</text>
+  <text class="a6" x="153.20" y="134" fill="#cccccc">t</text><text class="a7" x="162.28" y="134" fill="#cccccc">y</text><text class="a8" x="171.36" y="134" fill="#cccccc">p</text><text class="a9" x="180.44" y="134" fill="#cccccc">e</text><text class="a10" x="198.60" y="134" fill="#cccccc">p</text><text class="a11" x="207.68" y="134" fill="#cccccc">r</text><text class="a12" x="216.76" y="134" fill="#cccccc">o</text><text class="a13" x="225.84" y="134" fill="#cccccc">f</text><text class="a14" x="234.92" y="134" fill="#cccccc">i</text><text class="a15" x="244.00" y="134" fill="#cccccc">l</text><text class="a16" x="253.08" y="134" fill="#cccccc">e</text><text class="a17" x="262.16" y="134" fill="#cccccc">.</text><text class="a18" x="271.24" y="134" fill="#cccccc">t</text><text class="a19" x="280.32" y="134" fill="#cccccc">x</text><text class="a20" x="289.40" y="134" fill="#cccccc">t</text>
+  <rect class="typeCaret" x="153.20" y="120" width="8.8" height="17" fill="#cccccc"/>
+  <g class="a1"><rect x="17" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="145" width="63" height="21" fill="#f2f2f2"/><rect x="170" y="145" width="45" height="21" fill="#f2f2f2"/><rect x="233" y="145" width="27" height="21" fill="#f2f2f2"/><rect x="287" y="145" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="a2"><rect x="17" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="166" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="166" width="36" height="21" fill="#f2f2f2"/><rect x="287" y="166" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="a3"><rect x="17" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="187" width="45" height="21" fill="#f2f2f2"/><rect x="161" y="187" width="63" height="21" fill="#f2f2f2"/><rect x="233" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="260" y="187" width="18" height="21" fill="#f2f2f2"/><rect x="287" y="187" width="18" height="21" fill="#f2f2f2"/></g>
+  <g class="a4"><rect x="62" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="89" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="161" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="208" width="18" height="21" fill="#f2f2f2"/><rect x="269" y="208" width="36" height="21" fill="#f2f2f2"/></g>
+  <g class="a5"><rect x="17" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="89" y="229" width="63" height="21" fill="#f2f2f2"/><rect x="161" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="206" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="233" y="229" width="18" height="21" fill="#f2f2f2"/><rect x="278" y="229" width="27" height="21" fill="#f2f2f2"/></g>
+  <text class="a21 anim" x="17" y="272" fill="#cccccc">Third-year Computer Science / Philippines</text>
+  <text class="a22 anim" x="17" y="295" fill="#cccccc">RA!N SYSTEMS (branch of RA!N STUDIO) / Stellar Instawards grantee</text>
+  <text class="a23 anim" x="17" y="341" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs">C:\Users\sean&gt;</text>
+  <rect class="blink anim" x="153.20" y="327" width="8.8" height="17" fill="#cccccc"/>
+
+  <!-- static transcript -->
+  <text x="17" y="387" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; tree projects</text>
+  <text x="17" y="433" fill="#cccccc" xml:space="preserve">C:\Users\sean\projects</text>
+  <text x="17" y="456" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">INIT.AI</tspan></text>
+  <text x="17" y="479" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">urban heat intelligence</tspan></text>
+  <text x="17" y="502" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">tulay</tspan></text>
+  <text x="17" y="525" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">cross-border QR settlement</tspan></text>
+  <text x="17" y="571" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type pipelines.txt</text>
+  <text x="60" y="617" fill="#cccccc" font-size="13" letter-spacing="1.2">INIT.AI</text>
+  <g><rect x="60" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">SATELLITE DATA</text><text x="72" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">MODIS / SENTINEL-2</text><line x1="282" y1="648" x2="316" y2="648" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 644 L323 648 L316 652 Z" fill="#8a8a8a"/><rect x="328" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">HEAT INTELLIGENCE</text><text x="340" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">HOTSPOTS / EXPOSURE</text><line x1="550" y1="648" x2="584" y2="648" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 644 L591 648 L584 652 Z" fill="#8a8a8a"/><rect x="596" y="626" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="644" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">STELLAR ATTEST</text><text x="608" y="660" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">SOROBAN / TESTNET</text></g>
+  <text x="60" y="700" fill="#cccccc" font-size="13" letter-spacing="1.2">TULAY</text>
+  <g><rect x="60" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="72" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">USDC LOCK</text><text x="72" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">PASSKEY ACCOUNT</text><line x1="282" y1="731" x2="316" y2="731" stroke="#6f6f6f" stroke-width="1.3"/><path d="M316 727 L323 731 L316 735 Z" fill="#8a8a8a"/><rect x="328" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="340" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">MILESTONE ESCROW</text><text x="340" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">TRUSTLESS WORK</text><line x1="550" y1="731" x2="584" y2="731" stroke="#6f6f6f" stroke-width="1.3"/><path d="M584 727 L591 731 L584 735 Z" fill="#8a8a8a"/><rect x="596" y="709" width="216" height="44" rx="4" fill="#0c0c0c" stroke="#3a3a3a" stroke-width="1.2"/><text x="608" y="727" fill="#f2f2f2" font-size="12.5" letter-spacing="0.5">QR PAYOUT</text><text x="608" y="743" fill="#8a8a8a" font-size="10.5" letter-spacing="0.3">QR PH / GAIAN</text></g>
+  <text x="17" y="806" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; tree stack</text>
+  <text x="17" y="852" fill="#cccccc" xml:space="preserve">stack</text>
+  <text x="17" y="875" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">languages</tspan></text>
+  <text x="17" y="898" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">TypeScript / Python / Rust</tspan></text>
+  <text x="17" y="921" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">web</tspan></text>
+  <text x="17" y="944" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">React / Next.js / Vite / Tailwind CSS / FastAPI</tspan></text>
+  <text x="17" y="967" xml:space="preserve"><tspan fill="#6f6f6f">├── </tspan><tspan fill="#cccccc">data</tspan></text>
+  <text x="17" y="990" xml:space="preserve"><tspan fill="#6f6f6f">│   └── </tspan><tspan fill="#cccccc">PostgreSQL/PostGIS / Neon / SQLite / SQLAlchemy / Drizzle ORM</tspan></text>
+  <text x="17" y="1013" xml:space="preserve"><tspan fill="#6f6f6f">│       </tspan><tspan fill="#cccccc">NASA MODIS / Sentinel-2 / ESA WorldCover / WorldPop</tspan></text>
+  <text x="17" y="1036" xml:space="preserve"><tspan fill="#6f6f6f">└── </tspan><tspan fill="#cccccc">stellar</tspan></text>
+  <text x="17" y="1059" xml:space="preserve"><tspan fill="#6f6f6f">    └── </tspan><tspan fill="#cccccc">Soroban / USDC / Smart Account Kit / Trustless Work</tspan></text>
+  <text x="17" y="1082" xml:space="preserve"><tspan fill="#6f6f6f">        </tspan><tspan fill="#cccccc">Reflector / Fystack / Gaian</tspan></text>
+  <text x="17" y="1128" fill="#cccccc" xml:space="preserve">C:\Users\sean&gt; type activity.log</text>
+  <g transform="translate(17, 1139)"><rect x="0.5" y="0.5" width="865" height="291" rx="8" fill="#0c0c0c" stroke="#2b2b2b"/>
+    <text x="24" y="32" fill="#8a8a8a" font-size="12" letter-spacing="1.5">ACTIVITY.SIGNAL / LAST 12 MONTHS</text>
+    <text x="842" y="32" text-anchor="end" fill="#cccccc" font-size="12">675 CONTRIBUTIONS / 65 ACTIVE DAYS</text>
+    <line x1="24" y1="46" x2="842" y2="46" stroke="#1f1f1f"/>
+    <line x1="62.0" y1="68" x2="62.0" y2="198" stroke="#161616"/>
+      <line x1="85.2" y1="68" x2="85.2" y2="198" stroke="#161616"/>
+      <line x1="150.5" y1="68" x2="150.5" y2="198" stroke="#161616"/>
+      <line x1="209.6" y1="68" x2="209.6" y2="198" stroke="#161616"/>
+      <line x1="274.9" y1="68" x2="274.9" y2="198" stroke="#161616"/>
+      <line x1="338.2" y1="68" x2="338.2" y2="198" stroke="#161616"/>
+      <line x1="403.5" y1="68" x2="403.5" y2="198" stroke="#161616"/>
+      <line x1="466.8" y1="68" x2="466.8" y2="198" stroke="#161616"/>
+      <line x1="532.1" y1="68" x2="532.1" y2="198" stroke="#161616"/>
+      <line x1="597.5" y1="68" x2="597.5" y2="198" stroke="#161616"/>
+      <line x1="660.7" y1="68" x2="660.7" y2="198" stroke="#161616"/>
+      <line x1="726.1" y1="68" x2="726.1" y2="198" stroke="#161616"/>
+      <line x1="789.3" y1="68" x2="789.3" y2="198" stroke="#161616"/>
+    <line x1="62" y1="68.0" x2="842" y2="68.0" stroke="#181818" stroke-width="1"/>
+      <line x1="62" y1="133.0" x2="842" y2="133.0" stroke="#181818" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="62" y1="198.0" x2="842" y2="198.0" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="54" y="71.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">148</text>
+      <text x="54" y="136.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">74</text>
+      <text x="54" y="201.5" text-anchor="end" fill="#6f6f6f" font-size="10.5">0</text>
+    <g fill="#8a8a8a" fill-opacity="0.25"><path d="M325.5,191.9 H327.6 V198 H325.5 Z M365.6,194.5 H367.7 V198 H365.6 Z M367.7,197.1 H369.8 V198 H367.7 Z M369.8,197.1 H371.9 V198 H369.8 Z M422.5,195.4 H424.6 V198 H422.5 Z M430.9,196.2 H433.0 V198 H430.9 Z M445.7,194.5 H447.8 V198 H445.7 Z M536.3,193.6 H538.4 V198 H536.3 Z M544.8,176.0 H546.9 V198 H544.8 Z M546.9,192.7 H549.0 V198 H546.9 Z M563.7,170.8 H565.8 V198 H563.7 Z M565.8,196.2 H567.9 V198 H565.8 Z M567.9,196.2 H570.1 V198 H567.9 Z M570.1,175.2 H572.2 V198 H570.1 Z M572.2,185.7 H574.3 V198 H572.2 Z M574.3,194.5 H576.4 V198 H574.3 Z M576.4,196.2 H578.5 V198 H576.4 Z M578.5,196.2 H580.6 V198 H578.5 Z M580.6,187.5 H582.7 V198 H580.6 Z M582.7,196.2 H584.8 V198 H582.7 Z M584.8,190.1 H586.9 V198 H584.8 Z M589.0,196.2 H591.1 V198 H589.0 Z M593.2,196.2 H595.4 V198 H593.2 Z M595.4,181.3 H597.5 V198 H595.4 Z M599.6,196.2 H601.7 V198 H599.6 Z M608.0,196.2 H610.1 V198 H608.0 Z M624.9,191.0 H627.0 V198 H624.9 Z M641.7,193.6 H643.8 V198 H641.7 Z M662.8,183.9 H664.9 V198 H662.8 Z M683.9,196.2 H686.0 V198 H683.9 Z M694.4,196.2 H696.5 V198 H694.4 Z M696.5,197.1 H698.6 V198 H696.5 Z M717.6,193.6 H719.7 V198 H717.6 Z M719.7,184.8 H721.8 V198 H719.7 Z M723.9,183.9 H726.1 V198 H723.9 Z M726.1,188.3 H728.2 V198 H726.1 Z M728.2,195.4 H730.3 V198 H728.2 Z M730.3,193.6 H732.4 V198 H730.3 Z M740.8,194.5 H742.9 V198 H740.8 Z M742.9,196.2 H745.0 V198 H742.9 Z M753.5,184.8 H755.6 V198 H753.5 Z M755.6,192.7 H757.7 V198 H755.6 Z M764.0,197.1 H766.1 V198 H764.0 Z M770.3,195.4 H772.4 V198 H770.3 Z M772.4,196.2 H774.5 V198 H772.4 Z M776.6,196.2 H778.8 V198 H776.6 Z M778.8,197.1 H780.9 V198 H778.8 Z M783.0,187.5 H785.1 V198 H783.0 Z M795.6,162.0 H797.7 V198 H795.6 Z M797.7,187.5 H799.8 V198 H797.7 Z M804.1,142.7 H806.2 V198 H804.1 Z M806.2,183.1 H808.3 V198 H806.2 Z M810.4,189.2 H812.5 V198 H810.4 Z M812.5,185.7 H814.6 V198 H812.5 Z M814.6,186.6 H816.7 V198 H814.6 Z M816.7,191.0 H818.8 V198 H816.7 Z M818.8,142.7 H820.9 V198 H818.8 Z M820.9,179.6 H823.0 V198 H820.9 Z M823.0,181.3 H825.1 V198 H823.0 Z M825.1,190.1 H827.2 V198 H825.1 Z M827.2,184.8 H829.4 V198 H827.2 Z M829.4,191.9 H831.5 V198 H829.4 Z M835.7,180.4 H837.8 V198 H835.7 Z M837.8,190.1 H839.9 V198 H837.8 Z M839.9,192.7 H842.0 V198 H839.9 Z"/></g>
+    <path d="M62.0,198.0 H76.8 L76.8,198.0 H91.5 L91.5,198.0 H106.3 L106.3,198.0 H121.0 L121.0,198.0 H135.8 L135.8,198.0 H150.5 L150.5,198.0 H165.3 L165.3,198.0 H180.1 L180.1,198.0 H194.8 L194.8,198.0 H209.6 L209.6,198.0 H224.3 L224.3,198.0 H239.1 L239.1,198.0 H253.8 L253.8,198.0 H268.6 L268.6,198.0 H283.4 L283.4,198.0 H298.1 L298.1,198.0 H312.9 L312.9,191.9 H327.6 L327.6,198.0 H342.4 L342.4,198.0 H357.1 L357.1,192.7 H371.9 L371.9,198.0 H386.6 L386.6,198.0 H401.4 L401.4,198.0 H416.2 L416.2,195.4 H430.9 L430.9,196.2 H445.7 L445.7,194.5 H460.4 L460.4,198.0 H475.2 L475.2,198.0 H489.9 L489.9,198.0 H504.7 L504.7,198.0 H519.5 L519.5,198.0 H534.2 L534.2,166.4 H549.0 L549.0,198.0 H563.7 L563.7,126.9 H578.5 L578.5,174.3 H593.2 L593.2,177.8 H608.0 L608.0,196.2 H622.8 L622.8,191.0 H637.5 L637.5,193.6 H652.3 L652.3,183.9 H667.0 L667.0,198.0 H681.8 L681.8,194.5 H696.5 L696.5,197.1 H711.3 L711.3,166.4 H726.1 L726.1,181.3 H740.8 L740.8,179.6 H755.6 L755.6,191.9 H770.3 L770.3,180.4 H785.1 L785.1,151.4 H799.8 L799.8,106.6 H814.6 L814.6,68.0 H829.4 L829.4,161.1 H842.0 V198 H62 Z" fill="url(#hatch)"/>
+    <path d="M62.0,198.0 H76.8 L76.8,198.0 H91.5 L91.5,198.0 H106.3 L106.3,198.0 H121.0 L121.0,198.0 H135.8 L135.8,198.0 H150.5 L150.5,198.0 H165.3 L165.3,198.0 H180.1 L180.1,198.0 H194.8 L194.8,198.0 H209.6 L209.6,198.0 H224.3 L224.3,198.0 H239.1 L239.1,198.0 H253.8 L253.8,198.0 H268.6 L268.6,198.0 H283.4 L283.4,198.0 H298.1 L298.1,198.0 H312.9 L312.9,191.9 H327.6 L327.6,198.0 H342.4 L342.4,198.0 H357.1 L357.1,192.7 H371.9 L371.9,198.0 H386.6 L386.6,198.0 H401.4 L401.4,198.0 H416.2 L416.2,195.4 H430.9 L430.9,196.2 H445.7 L445.7,194.5 H460.4 L460.4,198.0 H475.2 L475.2,198.0 H489.9 L489.9,198.0 H504.7 L504.7,198.0 H519.5 L519.5,198.0 H534.2 L534.2,166.4 H549.0 L549.0,198.0 H563.7 L563.7,126.9 H578.5 L578.5,174.3 H593.2 L593.2,177.8 H608.0 L608.0,196.2 H622.8 L622.8,191.0 H637.5 L637.5,193.6 H652.3 L652.3,183.9 H667.0 L667.0,198.0 H681.8 L681.8,194.5 H696.5 L696.5,197.1 H711.3 L711.3,166.4 H726.1 L726.1,181.3 H740.8 L740.8,179.6 H755.6 L755.6,191.9 H770.3 L770.3,180.4 H785.1 L785.1,151.4 H799.8 L799.8,106.6 H814.6 L814.6,68.0 H829.4 L829.4,161.1 H842.0" fill="none" stroke="#e8e8e8" stroke-width="1.9" stroke-linejoin="miter"/>
+    <circle cx="814.6" cy="68.0" r="3" fill="#0c0c0c" stroke="#f2f2f2" stroke-width="1.8"/>
+    <line x1="85.2" y1="198" x2="85.2" y2="202.0" stroke="#3a3a3a"/>
+      <text x="85.2" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JAN</text>
+      <line x1="150.5" y1="198" x2="150.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="150.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">FEB</text>
+      <line x1="209.6" y1="198" x2="209.6" y2="202.0" stroke="#3a3a3a"/>
+      <text x="209.6" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">MAR</text>
+      <line x1="274.9" y1="198" x2="274.9" y2="202.0" stroke="#3a3a3a"/>
+      <text x="274.9" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">APR</text>
+      <line x1="338.2" y1="198" x2="338.2" y2="202.0" stroke="#3a3a3a"/>
+      <text x="338.2" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">MAY</text>
+      <line x1="403.5" y1="198" x2="403.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="403.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JUN</text>
+      <line x1="466.8" y1="198" x2="466.8" y2="202.0" stroke="#3a3a3a"/>
+      <text x="466.8" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">JUL</text>
+      <line x1="532.1" y1="198" x2="532.1" y2="202.0" stroke="#3a3a3a"/>
+      <text x="532.1" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">AUG</text>
+      <line x1="597.5" y1="198" x2="597.5" y2="202.0" stroke="#3a3a3a"/>
+      <text x="597.5" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">SEP</text>
+      <line x1="660.7" y1="198" x2="660.7" y2="202.0" stroke="#3a3a3a"/>
+      <text x="660.7" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">OCT</text>
+      <line x1="726.1" y1="198" x2="726.1" y2="202.0" stroke="#3a3a3a"/>
+      <text x="726.1" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">NOV</text>
+      <line x1="789.3" y1="198" x2="789.3" y2="202.0" stroke="#3a3a3a"/>
+      <text x="789.3" y="217" text-anchor="middle" fill="#8a8a8a" font-size="10" letter-spacing="0.5">DEC</text>
+    <line x1="24" y1="236" x2="842" y2="236" stroke="#1f1f1f"/>
+    <text x="24" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">PEAK DAY</text>
+    <text x="24" y="278" fill="#cccccc" font-size="11.5">2026-12-08 / 63</text>
+    <text x="260" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">PEAK WEEK</text>
+    <text x="260" y="278" fill="#cccccc" font-size="11.5">2026-12-13 / 148</text>
+    <text x="520" y="260" fill="#8a8a8a" font-size="10.5" letter-spacing="1">LONGEST STREAK</text>
+    <text x="520" y="278" fill="#cccccc" font-size="11.5">11 DAYS / 08-16..08-26</text></g>
+  <text x="17" y="1457" fill="#cccccc" textLength="127.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\Users\sean&gt;</text>
+  <rect x="153.20" y="1443" width="8.8" height="17" fill="#cccccc"/>
+</g>
+</svg>

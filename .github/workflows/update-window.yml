@@ -1,4 +1,4 @@
-name: Update terminal transcript
+name: Update command window
 
 on:
   schedule:
@@ -6,14 +6,14 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "scripts/update-transcript.mjs"
-      - ".github/workflows/update-transcript.yml"
+      - "scripts/update-window.mjs"
+      - ".github/workflows/update-window.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-transcript
+  group: update-window
   cancel-in-progress: false
 
 jobs:
@@ -28,17 +28,17 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate terminal transcript
-        run: node scripts/update-transcript.mjs
+      - name: Generate command window
+        run: node scripts/update-window.mjs
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cmd-transcript.svg
+          git add assets/cmd-window.svg
           if git diff --cached --quiet; then
-            echo "No transcript changes."
+            echo "No window changes."
           else
-            git commit -m "Update terminal transcript"
+            git commit -m "Update command window"
             git push
           fi

@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/cmd-hero.svg" width="100%" alt="Animated Windows Command Prompt window: C:\Users\sean&gt; type profile.txt — SEAN, third-year Computer Science, Philippines. RA!N SYSTEMS (branch of RA!N STUDIO), Stellar Instawards grantee." />
-</p>
-
-<p align="center">
-  <img src="assets/cmd-transcript.svg" width="100%" alt="Command Prompt window transcript: about, INIT.AI, Tulay, engineering stack, activity signal trace, and links" />
+  <img src="assets/cmd-window.svg" width="100%" alt="Command Prompt window: SEAN, third-year Computer Science, Philippines, RA!N SYSTEMS, Stellar Instawards grantee. Projects tree, boxed INIT.AI and Tulay pipelines, stack tree, and 12-month activity signal trace." />
 </p>
 
 <p align="center">
