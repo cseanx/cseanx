@@ -34,7 +34,7 @@ STELLAR     Soroban / USDC / Smart Account Kit / Trustless Work
 <pre>C:\Users\sean&gt; type activity.log</pre>
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="Terminal-style GitHub public contribution graph for cseanx over the last 12 months" />
+  <img src="assets/activity.svg" width="100%" alt="Terminal-style activity signal trace for cseanx over the last 12 months: weekly contribution waveform with peak day, peak week, and longest streak stats" />
 </p>
 
 <pre>C:\Users\sean&gt; start links
